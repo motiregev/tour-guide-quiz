@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>חזרה למורי דרך</title>
+<meta name="claude:search" content="אפליקציית חזרה וחידון לקורס מורי דרך: שאלות אמריקאיות ונכון או לא נכון, מחולקות לפי נושאים ולפי מקומות, עם משוב מיידי, הסבר קצר ומעקב התקדמות. עיצוב בגווני מדבר ושכבות סלע.">
+<meta name="theme-color" content="#7a3b22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+ <svg id="strata" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 0H400V30C330 26 300 34 250 40 200 46 120 40 0 34Z" fill="var(--l1)"/>
+  <path d="M0 34C120 40 200 46 250 40 300 34 330 26 400 30V48C320 46 290 54 240 58 180 62 90 54 0 50Z" fill="var(--l2)"/>
+  <path d="M0 50C90 54 180 62 240 58 290 54 320 46 400 48V66C330 64 300 72 230 74 160 76 80 68 0 66Z" fill="var(--l3)"/>
+  <path d="M0 66C80 68 160 76 230 74 300 72 330 64 400 66V90H0Z" fill="var(--l4)"/>
+ </svg>
+ <div class="hd">
+  <button id="back" class="ic" aria-label="חזרה" hidden>&#x2192;</button>
+  <h1 id="ttl">חזרה למורי דרך</h1>
+  <span id="streak" class="pill" hidden></span>
+ </div>
+</header>
+<main id="app"></main>
+<div id="toast" role="status" hidden></div>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
