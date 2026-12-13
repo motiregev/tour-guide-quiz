@@ -1,6 +1,8 @@
 {
 const REMOTE='https://raw.githubusercontent.com/motiregev/tour-guide-quiz/main/www/questions.json';
 const $=s=>document.querySelector(s);
+// Images added after this APK was built aren't in its assets: load them from GitHub instead.
+window.imgErr=i=>{if(i.dataset.r)return;i.dataset.r=1;i.src=REMOTE.replace('questions.json','')+i.getAttribute('src')};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const COLORS=['#b5462b','#2f6b4f','#c98d5c','#7a3b22','#5b6e8c','#8a6d2f','#a9512f','#3f7f6e','#9c4f6b','#6b8f6a','#7e5a9b','#3b7aa0','#8c5a3c'];
@@ -91,7 +93,7 @@ function quiz(){
  $('#app').innerHTML=`
  <div class="meta"><span>שאלה ${Q.i+1} מתוך ${Q.items.length}</span><span>${Q.right} נכונות</span></div>
  <div class="prog"><i style="width:${Q.i/Q.items.length*100}%"></i></div>
- <div class="q"><span class="tag">${esc(tags)}</span><p>${esc(q.q)}</p>${q.img?`<figure class="fig"><img src="${esc(q.img)}" alt="" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=REMOTE.replace('questions.json','')+this.getAttribute('src')}" onclick="this.closest('figure').classList.toggle('big')"><figcaption>הקישו על התמונה להגדלה</figcaption></figure>`:''}</div>
+ <div class="q"><span class="tag">${esc(tags)}</span><p>${esc(q.q)}</p>${q.img?`<figure class="fig"><img src="${esc(q.img)}" alt="" onerror="imgErr(this)" onclick="this.closest('figure').classList.toggle('big')"><figcaption>הקישו על התמונה להגדלה</figcaption></figure>`:''}</div>
  ${q.type==='tf'
   ?`<div class="opts tf"><button class="opt" data-v="1">נכון</button><button class="opt" data-v="0">לא נכון</button></div>`
   :`<div class="opts">${it.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>`}
@@ -125,7 +127,7 @@ function result(){
  <button class="cta" id="again">סבב נוסף באותו נושא</button>
  ${Q.wrong.length?`<button class="cta alt" id="redo">תרגל רק את ${Q.wrong.length} הטעויות</button>`:''}
  <button class="cta alt" id="home">למסך הבית</button>
- ${Q.wrong.length?`<h2>מה כדאי לחזור עליו</h2>${Q.wrong.map(w=>`<div class="mist">${w.q.img?`<img class="thumb" src="${esc(w.q.img)}" alt="">`:''}<p>${esc(w.q.q)}</p><div class="a">${esc(w.correctText)}</div><small>${esc(w.q.explain||'')}</small></div>`).join('')}`:''}`;
+ ${Q.wrong.length?`<h2>מה כדאי לחזור עליו</h2>${Q.wrong.map(w=>`<div class="mist">${w.q.img?`<img class="thumb" src="${esc(w.q.img)}" alt="" onerror="imgErr(this)">`:''}<p>${esc(w.q.q)}</p><div class="a">${esc(w.correctText)}</div><small>${esc(w.q.explain||'')}</small></div>`).join('')}`:''}`;
  const pool=Q.items.map(x=>x.q),title=Q.title,wr=Q.wrong.map(w=>w.q);
  $('#app').onclick=null;
  $('#again').onclick=()=>{const t=title;start(samePool(pool),t)};
