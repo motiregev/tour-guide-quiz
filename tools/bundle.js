@@ -11,6 +11,7 @@ for(const q of d.questions){
   if(q.type==='mc'){if(!Array.isArray(q.options)||q.options.length<2||!(q.answer in q.options))bad('bad options')}
   else if(q.type==='tf'){if(typeof q.answer!=='boolean')bad('tf answer must be boolean')}
   else bad('unknown type');
+  if(q.img&&!fs.existsSync(path.join(dir,q.img)))bad('missing image '+q.img);
 }
 fs.writeFileSync(path.join(dir,'questions.js'),'window.QDATA='+JSON.stringify(d)+';\n');
 console.log(`OK v${d.version}: ${d.questions.length} questions`);

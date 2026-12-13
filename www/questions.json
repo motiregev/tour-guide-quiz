@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "topics": [
   {
@@ -8070,6 +8070,805 @@
    "answer": true,
    "explain": "כ-1259, אחרי קרב קדש.",
    "source": "bronze-chart"
+  },
+  {
+   "id": "geo-summary-mc-001",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים הסכמטי של קמרי הנגב: מה שם הקמר המסומן 4?",
+   "img": "img/negev-anticlines.svg",
+   "options": [
+    "קמר חתירה",
+    "קמר חצרה",
+    "קמר הר בוקר",
+    "קמר ירוחם-חלוקים"
+   ],
+   "answer": 0,
+   "explain": "קמר חתירה, שבו נמצא המכתש הגדול.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-002",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים הסכמטי של קמרי הנגב: מה שם הקמר המסומן 5?",
+   "img": "img/negev-anticlines.svg",
+   "options": [
+    "קמר חצרה",
+    "קמר חתירה",
+    "קמר שחר-צבוע",
+    "קמר רמון"
+   ],
+   "answer": 0,
+   "explain": "קמר חצרה, שבו נמצא המכתש הקטן.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-003",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים הסכמטי של קמרי הנגב: מה שם הקמר המסומן 2?",
+   "img": "img/negev-anticlines.svg",
+   "options": [
+    "קמר הר בוקר",
+    "קמר ירוחם-חלוקים",
+    "קמר חצרה",
+    "קמר שחר-צבוע"
+   ],
+   "answer": 0,
+   "explain": "קמר הר בוקר, בהר הנגב.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-004",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים הסכמטי של קמרי הנגב: מה שם הקמר המסומן 3?",
+   "img": "img/negev-anticlines.svg",
+   "options": [
+    "קמר ירוחם-חלוקים",
+    "קמר הר בוקר",
+    "קמר חתירה",
+    "קמר חצרה"
+   ],
+   "answer": 0,
+   "explain": "קמר ירוחם-חלוקים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-005",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים הסכמטי של קמרי הנגב: מה שם הקמר המסומן 1?",
+   "img": "img/negev-anticlines.svg",
+   "options": [
+    "קמר שחר-צבוע",
+    "קמר חצרה",
+    "קמר הר בוקר",
+    "קמר חתירה"
+   ],
+   "answer": 0,
+   "explain": "קמר שחר-צבוע.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-006",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "central-negev",
+    "ramon"
+   ],
+   "q": "בעמוד השכבות הסכמטי (הצעירה למעלה): איזו חבורה מסומנת 4?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "חבורת יהודה",
+    "חבורת עבדת",
+    "חבורת חתירה",
+    "חבורת ארד"
+   ],
+   "answer": 0,
+   "explain": "חבורת יהודה: גיר ודולומיט קשים מהקרטיקון העליון, מעל חול החתירה.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-007",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "central-negev",
+    "ramon"
+   ],
+   "q": "בעמוד השכבות הסכמטי: איזו חבורה מסומנת 5, מתחת לחבורת יהודה?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "חבורת חתירה (אבן חול)",
+    "חבורת הר הצופים",
+    "חבורת עבדת",
+    "חבורת משחור"
+   ],
+   "answer": 0,
+   "explain": "אבן החול הנובית של חבורת חתירה, מהקרטיקון התחתון.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-008",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "central-negev",
+    "north-negev"
+   ],
+   "q": "בעמוד השכבות הסכמטי: איזו חבורה מסומנת 3, עם הרצועה הכהה בבסיסה?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "חבורת הר הצופים",
+    "חבורת עבדת",
+    "חבורת יהודה",
+    "חבורת חצבה"
+   ],
+   "answer": 0,
+   "explain": "חבורת הר הצופים: קירטון, צור ופוספט, ובבסיסה פצלי המשש הכהים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-009",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "central-negev"
+   ],
+   "q": "בעמוד השכבות הסכמטי: איזו חבורה מסומנת 2?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "חבורת עבדת",
+    "חבורת הר הצופים",
+    "חבורת חצבה",
+    "חבורת ארד"
+   ],
+   "answer": 0,
+   "explain": "חבורת עבדת מתקופת האאוקן, מעל הר הצופים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-010",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "ramon",
+    "big-crater"
+   ],
+   "q": "בעמוד השכבות הסכמטי: לאיזו תקופה שייכות השכבות המסומנות 6 ו-7?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "יורה",
+    "קרטיקון עליון",
+    "אאוקן",
+    "מיוקן"
+   ],
+   "answer": 0,
+   "explain": "חבורות ארד ומשחור הן שכבות יורה, שנחשפות רק בתוך המכתשים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-011",
+   "type": "mc",
+   "topic": "strata",
+   "places": [
+    "north-negev"
+   ],
+   "q": "בעמוד השכבות הסכמטי: מה מסומן 1, בראש העמוד?",
+   "img": "img/strata-column.svg",
+   "options": [
+    "חבורת חצבה",
+    "חבורת חתירה",
+    "חבורת יהודה",
+    "חבורת ארד"
+   ],
+   "answer": 0,
+   "explain": "חבורת חצבה הצעירה: חולות וחלוקים מהמיוקן.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-012",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך הסכמטי של מכתש: מה מייצגת השכבה הקשה המסומנת 1, שיוצרת את המצוק העליון?",
+   "img": "img/makhtesh-section.svg",
+   "options": [
+    "גיר ודולומיט של חבורת יהודה",
+    "אבן חול של חבורת חתירה",
+    "קירטון של חבורת הר הצופים",
+    "שכבות יורה"
+   ],
+   "answer": 0,
+   "explain": "הכיפה הקשה של חבורת יהודה; כשנפרצה, הסלעים הרכים שמתחתיה נסחפו.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-013",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך הסכמטי של מכתש: מה מסומן 2?",
+   "img": "img/makhtesh-section.svg",
+   "options": [
+    "אבן החול של חבורת חתירה",
+    "שכבות יורה",
+    "חבורת הר הצופים",
+    "חבורת עבדת"
+   ],
+   "answer": 0,
+   "explain": "החול הרך של חתירה נסחף בקלות, וזה המנגנון שיצר את המכתש.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-014",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך הסכמטי של מכתש: מה מסומן 4, מתחת לדופן התלולה?",
+   "img": "img/makhtesh-section.svg",
+   "options": [
+    "העתק הפוך",
+    "העתק נורמלי",
+    "העתק אופקי",
+    "קו שבירה של שכבת יורה"
+   ],
+   "answer": 0,
+   "explain": "העתק הפוך בעומק גרם לקימוט התלול בצד הדרום-מזרחי של הקמר.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-015",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך הסכמטי של מכתש: לאיזה כיוון פונה הצד התלול של הקמר?",
+   "img": "img/makhtesh-section.svg",
+   "options": [
+    "דרום-מזרח",
+    "צפון-מערב",
+    "צפון-מזרח",
+    "דרום-מערב"
+   ],
+   "answer": 0,
+   "explain": "קמרי הנגב אסימטריים: הצד הדרום-מזרחי תלול, הצפון-מערבי מתון.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-016",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך הסכמטי של מכתש: מה מסומן 3, בליבת הקמר בקרקעית המכתש?",
+   "img": "img/makhtesh-section.svg",
+   "options": [
+    "שכבות יורה",
+    "חבורת חתירה",
+    "חבורת יהודה",
+    "חבורת חצבה"
+   ],
+   "answer": 0,
+   "explain": "בליבת הקמר נחשפות השכבות העתיקות ביותר, מתקופת היורה.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-017",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [],
+   "q": "בתרשים ההעתקים: איזה סוג העתק מסומן 1?",
+   "img": "img/faults.svg",
+   "options": [
+    "העתק נורמלי",
+    "העתק הפוך",
+    "העתק אופקי",
+    "קמט"
+   ],
+   "answer": 0,
+   "explain": "העתק נורמלי נוצר במתיחה: הגוש העליון יורד ביחס לשני.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-018",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [],
+   "q": "בתרשים ההעתקים: איזה סוג העתק מסומן 2?",
+   "img": "img/faults.svg",
+   "options": [
+    "העתק הפוך",
+    "העתק נורמלי",
+    "העתק אופקי",
+    "שבר מתיחה"
+   ],
+   "answer": 0,
+   "explain": "העתק הפוך נוצר בלחיצה: הגוש העליון עולה ביחס לשני.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-019",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [
+    "dead-sea"
+   ],
+   "q": "בתרשים ההעתקים: איזה סוג העתק מסומן 3, שבו הנחל הוסט הצידה?",
+   "img": "img/faults.svg",
+   "options": [
+    "העתק אופקי",
+    "העתק נורמלי",
+    "העתק הפוך",
+    "קמר"
+   ],
+   "answer": 0,
+   "explain": "בהעתק אופקי הגושים נעים זה לצד זה, כמו לאורך העתק ים המלח.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-020",
+   "type": "mc",
+   "topic": "shfela-geo",
+   "places": [
+    "azeka",
+    "qeiyafa",
+    "lachish"
+   ],
+   "q": "בחתך הסכמטי ממערב למזרח: מה מסומן 3?",
+   "img": "img/shfela-profile.svg",
+   "options": [
+    "השפלה הגבוהה",
+    "השפלה הנמוכה",
+    "מישור החוף",
+    "רכס חברון"
+   ],
+   "answer": 0,
+   "explain": "השפלה הגבוהה, ובה גבעות גיר קשה (נארי).",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-021",
+   "type": "mc",
+   "topic": "shfela-geo",
+   "places": [
+    "azeka",
+    "qeiyafa",
+    "lachish"
+   ],
+   "q": "בחתך הסכמטי ממערב למזרח: מה מסומן 4, בין השפלה להר?",
+   "img": "img/shfela-profile.svg",
+   "options": [
+    "עמק התלם (עמק השוחה)",
+    "השפלה הנמוכה",
+    "מישור החוף",
+    "רכס חברון"
+   ],
+   "answer": 0,
+   "explain": "עמק התלם (השוחה) נחצב בקירטון הרך שבין השפלה הגבוהה לרכס ההר.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-022",
+   "type": "mc",
+   "topic": "shfela-geo",
+   "places": [
+    "azeka",
+    "lachish"
+   ],
+   "q": "בחתך הסכמטי ממערב למזרח: מה מסומן 2?",
+   "img": "img/shfela-profile.svg",
+   "options": [
+    "השפלה הנמוכה",
+    "השפלה הגבוהה",
+    "עמק התלם",
+    "רכס חברון"
+   ],
+   "answer": 0,
+   "explain": "השפלה הנמוכה, גבעות מעוגלות של קירטון רך.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-023",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [
+    "dead-sea"
+   ],
+   "q": "במפת הלוח הערבי: מה מסומן 2?",
+   "img": "img/arabian-plate.svg",
+   "options": [
+    "העתק ים המלח (גבול טרנספורם)",
+    "רכס הטאורוס-זגרוס",
+    "הבקע בים סוף",
+    "גבול התנגשות"
+   ],
+   "answer": 0,
+   "explain": "לאורך העתק ים המלח הלוח הערבי נע צפונה ביחס ללוח סיני, תזוזה אופקית שמאלית.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-024",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [],
+   "q": "במפת הלוח הערבי: איזה סוג גבול מסומן 1, בים סוף?",
+   "img": "img/arabian-plate.svg",
+   "options": [
+    "גבול מתרחק",
+    "גבול מתקרב",
+    "טרנספורם",
+    "אין שם גבול לוחות"
+   ],
+   "answer": 0,
+   "explain": "בים סוף הלוח הערבי מתרחק מאפריקה ונוצר קרום אוקייני חדש.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-025",
+   "type": "mc",
+   "topic": "tectonics",
+   "places": [],
+   "q": "במפת הלוח הערבי: מה קורה בגבול המסומן 3, בצפון-מזרח?",
+   "img": "img/arabian-plate.svg",
+   "options": [
+    "התנגשות שמקמטת את הרי הטאורוס והזגרוס",
+    "התרחקות ויצירת קרום חדש",
+    "תזוזה אופקית בלבד",
+    "אין פעילות"
+   ],
+   "answer": 0,
+   "explain": "הלוח הערבי מתנגש באירואסיה ומקמט את רכסי הטאורוס-זגרוס.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-026",
+   "type": "mc",
+   "topic": "north-negev",
+   "places": [
+    "north-negev"
+   ],
+   "q": "בתמונה מאזור ירוחם: איזו חבורה מסומנת 1 (הרצועה הכהה)?",
+   "img": "img/yeruham-scopus-avdat.jpg",
+   "options": [
+    "חבורת הר הצופים",
+    "חבורת עבדת",
+    "חבורת יהודה",
+    "חבורת חתירה"
+   ],
+   "answer": 0,
+   "explain": "הרצועה הכהה היא חבורת הר הצופים, ומעליה הגבעה הבהירה של עבדת.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-027",
+   "type": "mc",
+   "topic": "north-negev",
+   "places": [
+    "north-negev"
+   ],
+   "q": "בתמונה מאזור ירוחם: איזו חבורה בונה את הגבעה הבהירה המסומנת 2?",
+   "img": "img/yeruham-scopus-avdat.jpg",
+   "options": [
+    "חבורת עבדת",
+    "חבורת הר הצופים",
+    "חבורת חתירה",
+    "חבורת ארד"
+   ],
+   "answer": 0,
+   "explain": "הגיר והקירטון הבהירים של חבורת עבדת.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-028",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "בתמונה ממכתש רמון: מה מסומן 1?",
+   "img": "img/ramon-ardon.jpg",
+   "options": [
+    "הר ארדון",
+    "הר רמון",
+    "שן רמון",
+    "הר סהרונים"
+   ],
+   "answer": 0,
+   "explain": "הר ארדון שבמזרח המכתש.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-029",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "בתמונה ממכתש רמון: מה מסומן 3?",
+   "img": "img/ramon-ardon.jpg",
+   "options": [
+    "בקעת ארדון",
+    "בקעת מחמל",
+    "נחל רמון",
+    "גבעת גיר"
+   ],
+   "answer": 0,
+   "explain": "בקעת ארדון, משני צדי הר ארדון.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-030",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "בתמונה ממכתש רמון: מה מסומן 2?",
+   "img": "img/ramon-ardon.jpg",
+   "options": [
+    "בקעת מחמל",
+    "בקעת ארדון",
+    "הר ארדון",
+    "מעלה רמון"
+   ],
+   "answer": 0,
+   "explain": "בקעת מחמל.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-031",
+   "type": "mc",
+   "topic": "structures",
+   "places": [
+    "north-negev"
+   ],
+   "q": "בתמונה מאזור ירוחם: איך נקראים המשולשים המסומנים 1 על מדרון הקמר?",
+   "img": "img/yeruham-flatirons.jpg",
+   "options": [
+    "מצלעות",
+    "קוסטות",
+    "דייקים",
+    "מכתשונים"
+   ],
+   "answer": 0,
+   "explain": "שכבות הצור הקשות שבמדרון הנטוי נבלות למשולשים שנקראים מצלעות.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "gezer-mc-062",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "gezer"
+   ],
+   "q": "מה רואים בתמונה?",
+   "img": "img/gezer-calendar.jpg",
+   "options": [
+    "לוח גזר",
+    "כתובת השילוח",
+    "תחם גזר",
+    "מצבת מישע"
+   ],
+   "answer": 0,
+   "explain": "לוח גזר, לוח חקלאי של חודשי השנה, מהכתובות העבריות הקדומות.",
+   "source": "tour-gezer"
+  },
+  {
+   "id": "gezer-mc-063",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "gezer"
+   ],
+   "q": "מה כתוב בכתובת שבתמונה, שנמצאה סביב גזר?",
+   "img": "img/gezer-boundary.jpg",
+   "options": [
+    "תחם גזר",
+    "לוח גזר",
+    "לחזקיהו",
+    "למלך"
+   ],
+   "answer": 0,
+   "explain": "כתובות \"תחם גזר\" סימנו את גבול העיר.",
+   "source": "tour-gezer"
+  },
+  {
+   "id": "gezer-mc-064",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "gezer"
+   ],
+   "q": "בתרשים: מה משותף לשערים במגידו, בחצור ובגזר?",
+   "img": "img/six-chamber-gates.jpg",
+   "options": [
+    "כולם שערים בני שישה תאים, המיוחסים לבנייה של שלמה",
+    "כולם שערים כנעניים מתקופת הברונזה",
+    "כולם שערים רומיים",
+    "כולם נבנו בידי האשורים"
+   ],
+   "answer": 0,
+   "explain": "לפי מלכים א ט, שלמה בנה את חצור, מגידו וגזר, והשערים הדומים מיוחסים לכך.",
+   "source": "tour-gezer"
+  },
+  {
+   "id": "gezer-mc-065",
+   "type": "mc",
+   "topic": "history",
+   "places": [
+    "gezer"
+   ],
+   "q": "מה מתאר התבליט שבתמונה?",
+   "img": "img/assyrian-siege-relief.jpg",
+   "options": [
+    "מצור אשורי על עיר (כנראה כיבוש גזר)",
+    "קרב מכבים ביוונים",
+    "מצור רומי על ירושלים",
+    "מלחמת דוד בפלשתים"
+   ],
+   "answer": 0,
+   "explain": "תבליט אשורי שמתאר מצור על עיר, ככל הנראה גזר.",
+   "source": "tour-gezer"
+  },
+  {
+   "id": "azeka-mc-036",
+   "type": "mc",
+   "topic": "history",
+   "places": [
+    "azeka"
+   ],
+   "q": "הכתובת בתמונה מתעדת מסע של מלך אשור שבו נכבשה עזקה. מי המלך?",
+   "img": "img/azeka-inscription.jpg",
+   "options": [
+    "סנחריב",
+    "נבוכדנאצר",
+    "שלמנאסר",
+    "תגלת פלאסר"
+   ],
+   "answer": 0,
+   "explain": "כתובת עזקה מתעדת את מסע סנחריב ליהודה בימי חזקיהו.",
+   "source": "tour-azeka"
+  },
+  {
+   "id": "lachish-mc-040",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "lachish"
+   ],
+   "q": "בתמונה משער לכיש: מה מסומן 2, ליד המזבח?",
+   "img": "img/lachish-altar-toilet.jpg",
+   "options": [
+    "אסלה שהוצבה כדי לחלל את המקום",
+    "מקווה טהרה",
+    "בור מים",
+    "אגן ניקוז לדם הקורבנות"
+   ],
+   "answer": 0,
+   "explain": "האסלה במקדש השער מבטאת חילול מכוון של המקום, חלק מהרפורמה של חזקיהו.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "mamshit-mc-038",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "mamshit"
+   ],
+   "q": "מה רואים בתמונה מממשית?",
+   "img": "img/mamshit-baptistery.jpg",
+   "options": [
+    "אגן טבילה בצורת צלב בכנסייה",
+    "מקווה טהרה יהודי",
+    "בור מים נבטי",
+    "גת ליין"
+   ],
+   "answer": 0,
+   "explain": "אגן הטבילה בצורת צלב, ולצידו אגן קטן לטבילת תינוקות.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-039",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "mamshit"
+   ],
+   "q": "מה הממצא שבתמונה מממשית?",
+   "img": "img/mamshit-mill.jpg",
+   "options": [
+    "ריחיים שהופעלו בכוח חמור",
+    "בית בד לשמן",
+    "גת ליין",
+    "אבן מיל רומית"
+   ],
+   "answer": 0,
+   "explain": "ריחיים מבזלת שהופעלו בעזרת בהמה.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "geo-summary-tf-001",
+   "type": "tf",
+   "topic": "structures",
+   "places": [
+    "north-negev",
+    "central-negev"
+   ],
+   "q": "בתרשים קמרי הנגב: הקמר המסומן 4 הוא קמר חצרה.",
+   "img": "img/negev-anticlines.svg",
+   "answer": false,
+   "explain": "4 הוא חתירה (המכתש הגדול); חצרה הוא 5.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-tf-002",
+   "type": "tf",
+   "topic": "craters",
+   "places": [
+    "big-crater",
+    "small-crater",
+    "ramon"
+   ],
+   "q": "בחתך המכתש: השכבה המסומנת 5 על המדרון היא חבורת הר הצופים.",
+   "img": "img/makhtesh-section.svg",
+   "answer": true,
+   "explain": "הרצועה הכהה על הדופן היא חבורת הר הצופים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "lachish-tf-008",
+   "type": "tf",
+   "topic": "archaeology",
+   "places": [
+    "lachish"
+   ],
+   "q": "בתמונה משער לכיש: קרני המזבח המסומן 1 נשברו בכוונה.",
+   "img": "img/lachish-altar-toilet.jpg",
+   "answer": true,
+   "explain": "קרני המזבח קוצצו, כנראה במסגרת הרפורמה הדתית של חזקיהו.",
+   "source": "tour-lachish"
   }
  ]
 }

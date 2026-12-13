@@ -89,7 +89,7 @@ function quiz(){
  $('#app').innerHTML=`
  <div class="meta"><span>שאלה ${Q.i+1} מתוך ${Q.items.length}</span><span>${Q.right} נכונות</span></div>
  <div class="prog"><i style="width:${Q.i/Q.items.length*100}%"></i></div>
- <div class="q"><span class="tag">${esc(tags)}</span><p>${esc(q.q)}</p></div>
+ <div class="q"><span class="tag">${esc(tags)}</span><p>${esc(q.q)}</p>${q.img?`<figure class="fig"><img src="${esc(q.img)}" alt="" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=REMOTE.replace('questions.json','')+this.getAttribute('src')}" onclick="this.closest('figure').classList.toggle('big')"><figcaption>הקישו על התמונה להגדלה</figcaption></figure>`:''}</div>
  ${q.type==='tf'
   ?`<div class="opts tf"><button class="opt" data-v="1">נכון</button><button class="opt" data-v="0">לא נכון</button></div>`
   :`<div class="opts">${it.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>`}
@@ -123,7 +123,7 @@ function result(){
  <button class="cta" id="again">סבב נוסף באותו נושא</button>
  ${Q.wrong.length?`<button class="cta alt" id="redo">תרגל רק את ${Q.wrong.length} הטעויות</button>`:''}
  <button class="cta alt" id="home">למסך הבית</button>
- ${Q.wrong.length?`<h2>מה כדאי לחזור עליו</h2>${Q.wrong.map(w=>`<div class="mist"><p>${esc(w.q.q)}</p><div class="a">${esc(w.correctText)}</div><small>${esc(w.q.explain||'')}</small></div>`).join('')}`:''}`;
+ ${Q.wrong.length?`<h2>מה כדאי לחזור עליו</h2>${Q.wrong.map(w=>`<div class="mist">${w.q.img?`<img class="thumb" src="${esc(w.q.img)}" alt="">`:''}<p>${esc(w.q.q)}</p><div class="a">${esc(w.correctText)}</div><small>${esc(w.q.explain||'')}</small></div>`).join('')}`:''}`;
  const pool=Q.items.map(x=>x.q),title=Q.title,wr=Q.wrong.map(w=>w.q);
  $('#app').onclick=null;
  $('#again').onclick=()=>{const t=title;start(samePool(pool),t)};
