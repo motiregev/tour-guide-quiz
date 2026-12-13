@@ -33,8 +33,8 @@ function home(){
  <div class="hero"><div><b>${all.length}</b><span>שאלות במאגר</span></div><div><b>${m}</b><span>שאלות שולטות</span></div><div><b>${tot?Math.round(cor/tot*100)+'%':'–'}</b><span>דיוק כללי</span></div></div>
  <div class="modes">
   <button class="mode" data-go="all"><span class="dot" style="background:${COLORS[0]}">כ</span><div><b>כללי: כל החומר</b><small>שאלות מעורבבות מכל הנושאים והמקומות</small></div></button>
-  <button class="mode" data-go="topics"><span class="dot" style="background:${COLORS[1]}">נ</span><div><b>לפי נושא</b><small>${D.topics.length} נושאים, מבליה ועד טקטוניקה</small></div></button>
-  <button class="mode" data-go="places"><span class="dot" style="background:${COLORS[2]}">מ</span><div><b>לפי מקום</b><small>${D.places.length} אזורים וסיורים</small></div></button>
+  <button class="mode" data-go="topics"><span class="dot" style="background:${COLORS[1]}">נ</span><div><b>לפי נושא</b><small>${D.topics.length} נושאים, מגאולוגיה ועד ארכיאולוגיה</small></div></button>
+  <button class="mode" data-go="places"><span class="dot" style="background:${COLORS[2]}">מ</span><div><b>לפי מקום</b><small>${D.places.length} אתרים וסיורים</small></div></button>
   <button class="mode" data-go="mist"><span class="dot" style="background:${COLORS[3]}">ט</span><div><b>הטעויות שלי</b><small>${mk?mk+' שאלות לחזור עליהן':'אין טעויות פתוחות'}</small></div></button>
  </div>
  <div class="lbl">מספר שאלות בסבב</div>
@@ -54,12 +54,14 @@ function home(){
 }
 
 function groups(kind){
- const isT=kind==='topics',list=isT?D.topics:D.places;
+ const isT=kind==='topics',src=isT?D.topics:D.places,ord=[...new Set(src.map(g=>g.group))],list=[...src].sort((a,b)=>ord.indexOf(a.group)-ord.indexOf(b.group));
  head(isT?'לפי נושא':'לפי מקום',true);
+ let lastG=null;
  $('#app').innerHTML=`<div class="list">${list.map((g,i)=>{
   const qq=qs().filter(q=>isT?q.topic===g.id:(q.places||[]).includes(g.id)),m=mastered(qq);
   if(!qq.length)return'';
-  return `<button class="row" data-id="${esc(g.id)}"><b>${esc(g.name)}</b><small>${m}/${qq.length}</small><span class="bar"><i style="width:${qq.length?m/qq.length*100:0}%"></i></span></button>`}).join('')}</div>
+  const hdr=g.group&&g.group!==lastG?`<h2>${esc(g.group)}</h2>`:'';lastG=g.group||lastG;
+  return hdr+`<button class="row" data-id="${esc(g.id)}"><b>${esc(g.name)}</b><small>${m}/${qq.length}</small><span class="bar"><i style="width:${qq.length?m/qq.length*100:0}%"></i></span></button>`}).join('')}</div>
   <p class="foot">הפס מראה כמה שאלות ענית עליהן נכון בפעם האחרונה</p>`;
  $('#app').onclick=e=>{const b=e.target.closest('.row');if(!b)return;
   const id=b.dataset.id,qq=qs().filter(q=>isT?q.topic===id:(q.places||[]).includes(id));
