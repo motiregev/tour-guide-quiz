@@ -35,6 +35,7 @@ function home(){
   <button class="mode" data-go="all"><span class="dot" style="background:${COLORS[0]}">כ</span><div><b>כללי: כל החומר</b><small>שאלות מעורבבות מכל הנושאים והמקומות</small></div></button>
   <button class="mode" data-go="topics"><span class="dot" style="background:${COLORS[1]}">נ</span><div><b>לפי נושא</b><small>${D.topics.length} נושאים, מגאולוגיה ועד ארכיאולוגיה</small></div></button>
   <button class="mode" data-go="places"><span class="dot" style="background:${COLORS[2]}">מ</span><div><b>לפי מקום</b><small>${D.places.length} אתרים וסיורים</small></div></button>
+  <button class="mode" data-go="pics"><span class="dot" style="background:${COLORS[4%COLORS.length]}">ת</span><div><b>זהה מהתמונה</b><small>${all.filter(q=>q.img).length} שאלות על תמונות, תרשימים ומפות</small></div></button>
   <button class="mode" data-go="mist"><span class="dot" style="background:${COLORS[3]}">ט</span><div><b>הטעויות שלי</b><small>${mk?mk+' שאלות לחזור עליהן':'אין טעויות פתוחות'}</small></div></button>
  </div>
  <div class="lbl">מספר שאלות בסבב</div>
@@ -48,6 +49,7 @@ function home(){
   if(b.dataset.t){prefs.t=b.dataset.t;ls.set('prefs',prefs);return home()}
   const g=b.dataset.go;
   if(g==='all')start(qs(),'כל החומר');
+  else if(g==='pics')start(qs().filter(q=>q.img),'זהה מהתמונה');
   else if(g==='mist'){const l=mistakes();l.length?start(l,'הטעויות שלי',true):toast('אין כרגע טעויות לתרגל')}
   else location.hash=g;
  };

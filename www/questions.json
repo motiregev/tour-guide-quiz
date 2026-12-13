@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-13",
  "topics": [
   {
@@ -11523,6 +11523,615 @@
    "answer": true,
    "explain": "בכיוון מזרח-מערב.",
    "source": "tour-negev2"
+  },
+  {
+   "id": "lachish-mc-041",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "lachish"
+   ],
+   "q": "זהה את המקום: באיזה תל נמצא השער שבתמונה?",
+   "img": "img/id-lachish-gate.jpg",
+   "options": [
+    "תל לכיש",
+    "תל עזקה",
+    "חורבת קיאפה",
+    "תל גזר"
+   ],
+   "answer": 0,
+   "explain": "השער של לכיש, עם חדרי השער משני הצדדים.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "lachish-mc-042",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "lachish"
+   ],
+   "q": "זהה את המקום: באיזה תל צולם קיר התמך המסומן 1?",
+   "img": "img/id-lachish-palace.jpg",
+   "options": [
+    "תל לכיש",
+    "תל גזר",
+    "תל עזקה",
+    "ממשית"
+   ],
+   "answer": 0,
+   "explain": "קיר התמך של הארמון בלכיש, מתקופת המלוכה.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "lachish-mc-043",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "lachish"
+   ],
+   "q": "בתל לכיש: מה מסומן 1 בתמונה?",
+   "img": "img/id-lachish-palace.jpg",
+   "options": [
+    "קיר התמך של הארמון מתקופת המלוכה",
+    "סוללת המצור האשורית",
+    "החומה הכנענית",
+    "שער העיר"
+   ],
+   "answer": 0,
+   "explain": "על מסד הארמון מוצגים היום כיסאות שמייצגים את מלכי יהודה.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "lachish-mc-044",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "lachish"
+   ],
+   "q": "במבט מארמון לכיש: מה התל המסומן 2?",
+   "img": "img/id-lachish-view.jpg",
+   "options": [
+    "תל מרשה",
+    "תל גודד",
+    "תל עזקה",
+    "תל צפית"
+   ],
+   "answer": 0,
+   "explain": "תל מרשה. לידו נלחמו במסע זרח הכושי.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "lachish-mc-045",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "lachish"
+   ],
+   "q": "במבט מארמון לכיש: מה התל המסומן 1?",
+   "img": "img/id-lachish-view.jpg",
+   "options": [
+    "תל גודד",
+    "תל מרשה",
+    "תל ירמות",
+    "תל צפית"
+   ],
+   "answer": 0,
+   "explain": "תל גודד, ברכס עזקה-גודד של השפלה הגבוהה.",
+   "source": "tour-lachish"
+  },
+  {
+   "id": "mamshit-mc-040",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "mamshit"
+   ],
+   "q": "זהה את המקום: איפה צולם המשקוף עם הצלבים?",
+   "img": "img/id-mamshit-lintel.jpg",
+   "options": [
+    "ממשית",
+    "חורבת קיאפה",
+    "תל גזר",
+    "חאן סהרונים"
+   ],
+   "answer": 0,
+   "explain": "אבנים עם צלבים חקוקים מהתקופה הביזנטית בממשית.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-041",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "mamshit"
+   ],
+   "q": "במבט מהעיר הנבטית: מה שם הנחל המסומן 1?",
+   "img": "img/id-mamshit-stream.jpg",
+   "options": [
+    "נחל ממשית",
+    "נחל צין",
+    "נחל רמון",
+    "נחל חתירה"
+   ],
+   "answer": 0,
+   "explain": "סכרים בנחל עצרו שיטפונות כחלק ממערכת המים של העיר.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-042",
+   "type": "mc",
+   "topic": "nabateans",
+   "places": [
+    "mamshit"
+   ],
+   "q": "מה המבנה שבתמונה מממשית?",
+   "img": "img/id-mamshit-pool.jpg",
+   "options": [
+    "בריכת אגירה עירונית שהייתה מקורה בקשתות ועמודים",
+    "בית מרחץ",
+    "מקדש נבטי",
+    "אורוות סוסים"
+   ],
+   "answer": 0,
+   "explain": "הקירוי מנע אידוי. אליה נוקזו מי הגשמים מכל העיר.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-043",
+   "type": "mc",
+   "topic": "nabateans",
+   "places": [
+    "mamshit"
+   ],
+   "q": "מה מאפיין את החלונות בבתי ממשית, כמו במגדל שבתמונה?",
+   "img": "img/id-mamshit-windows.jpg",
+   "options": [
+    "גבוהים וצרים מבחוץ ומתרחבים פנימה, נגד קרינה ואבק",
+    "רחבים, כדי להכניס אור רב",
+    "עגולים ומעוטרים",
+    "עשויים זכוכית צבעונית"
+   ],
+   "answer": 0,
+   "explain": "החלונות במגדל שבמרכז העיר, לא המגדל שבחומה.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-044",
+   "type": "mc",
+   "topic": "nabateans",
+   "places": [
+    "mamshit"
+   ],
+   "q": "למה קירו בממשית בקשתות ובלוחות אבן, כמו בתמונה?",
+   "img": "img/id-mamshit-arches.jpg",
+   "options": [
+    "כי אין עץ במדבר",
+    "כי זה היה זול יותר מעץ בכל מקום",
+    "כדי לקשט את הבית",
+    "כי כך ציוו הרומאים"
+   ],
+   "answer": 0,
+   "explain": "קשתות נושאות לוחות גיר שיוצרים את התקרה.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "mamshit-mc-045",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "mamshit"
+   ],
+   "q": "זהה את המקום: איפה צולמו הקשתות?",
+   "img": "img/id-mamshit-arches.jpg",
+   "options": [
+    "ממשית",
+    "לכיש",
+    "קיאפה",
+    "גזר"
+   ],
+   "answer": 0,
+   "explain": "הקשתות נשאו את קירוי האבן בבתי ממשית.",
+   "source": "tour-mamshit"
+  },
+  {
+   "id": "qeiyafa-mc-030",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "qeiyafa"
+   ],
+   "q": "במבט מחורבת קיאפה: מה מסומן 1, מעבר לנחל האלה?",
+   "img": "img/id-qeiyafa-view.jpg",
+   "options": [
+    "תל שוכה",
+    "תל עזקה",
+    "תל לכיש",
+    "תל ירמות"
+   ],
+   "answer": 0,
+   "explain": "תל שוכה (תל סוכו). הפלשתים חנו \"בין שוכה ובין עזקה\".",
+   "source": "tour-qeiyafa"
+  },
+  {
+   "id": "qeiyafa-mc-031",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "qeiyafa"
+   ],
+   "q": "בחורבת קיאפה: מה מסומן 2?",
+   "img": "img/id-qeiyafa-view.jpg",
+   "options": [
+    "השער הדרומי",
+    "השער המערבי",
+    "מקדש",
+    "בית הבד"
+   ],
+   "answer": 0,
+   "explain": "לקיאפה שני שערים, ולכן היא מזוהה עם שעריים.",
+   "source": "tour-qeiyafa"
+  },
+  {
+   "id": "qeiyafa-mc-032",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "qeiyafa"
+   ],
+   "q": "זהה את המקום: באיזה אתר נמצא השער עם אבני הענק?",
+   "img": "img/id-qeiyafa-gate.jpg",
+   "options": [
+    "חורבת קיאפה",
+    "תל לכיש",
+    "ממשית",
+    "תל עזקה"
+   ],
+   "answer": 0,
+   "explain": "השער המערבי של קיאפה. אבן הסף שוקלת כ-8 טון.",
+   "source": "tour-qeiyafa"
+  },
+  {
+   "id": "qeiyafa-mc-033",
+   "type": "mc",
+   "topic": "archaeology",
+   "places": [
+    "qeiyafa"
+   ],
+   "q": "בשער של קיאפה: מה מסומן 1?",
+   "img": "img/id-qeiyafa-channel.jpg",
+   "options": [
+    "תעלה שמונעת ממי גשם להרוס את הטיח והשער",
+    "צינור מים מהמעיין",
+    "בור קבורה",
+    "תעלת ביוב של בית מרחץ"
+   ],
+   "answer": 0,
+   "explain": "בשני השערים של קיאפה יש תעלה כזו מתחת לשער.",
+   "source": "tour-qeiyafa"
+  },
+  {
+   "id": "azeka-mc-037",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "azeka"
+   ],
+   "q": "במבט מתל עזקה: מה מסומן 1?",
+   "img": "img/id-azeka-gath.jpg",
+   "options": [
+    "תל צפית, גת הקדומה",
+    "תל לכיש",
+    "תל גזר",
+    "תל שוכה"
+   ],
+   "answer": 0,
+   "explain": "גת הייתה אחת מחמש ערי הפלשתים.",
+   "source": "tour-azeka"
+  },
+  {
+   "id": "azeka-mc-038",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "azeka",
+    "qeiyafa"
+   ],
+   "q": "במבט מתל עזקה: מה מסומן 2?",
+   "img": "img/id-azeka-view.jpg",
+   "options": [
+    "חורבת קיאפה (שעריים)",
+    "תל ירמות",
+    "תל שוכה",
+    "בית שמש"
+   ],
+   "answer": 0,
+   "explain": "רשימת הערים ביהושע טו כוללת אתרים שרואים מכאן: צרעה, ירמות, שוכה, עזקה ושעריים.",
+   "source": "tour-azeka"
+  },
+  {
+   "id": "azeka-mc-039",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "azeka"
+   ],
+   "q": "במבט מתל עזקה: מה מסומן 1, ליד בית שמש?",
+   "img": "img/id-azeka-view.jpg",
+   "options": [
+    "תל ירמות",
+    "תל צפית",
+    "תל גזר",
+    "תל מרשה"
+   ],
+   "answer": 0,
+   "explain": "ירמות היא אחת מערי השפלה ביהושע טו.",
+   "source": "tour-azeka"
+  },
+  {
+   "id": "azeka-mc-040",
+   "type": "mc",
+   "topic": "landscape",
+   "places": [
+    "azeka"
+   ],
+   "q": "במבט מתל עזקה: מה מסומן 3, ברקע במזרח?",
+   "img": "img/id-azeka-view.jpg",
+   "options": [
+    "קמר חברון",
+    "רכס הכרמל",
+    "הרי ירושלים",
+    "מדבר יהודה"
+   ],
+   "answer": 0,
+   "explain": "ההר המרכזי מתנשא מעבר לעמק התלם.",
+   "source": "tour-azeka"
+  },
+  {
+   "id": "geo-summary-mc-032",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater"
+   ],
+   "q": "זהה את המקום: על איזה מכתש התצפית מהר אבנון?",
+   "img": "img/id-bigcrater-avnon.jpg",
+   "options": [
+    "המכתש הגדול",
+    "מכתש רמון",
+    "המכתש הקטן",
+    "מכתש עריף"
+   ],
+   "answer": 0,
+   "explain": "מהר אבנון רואים את נחל חתירה במוצא המכתש ואת המצלעות.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-033",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater"
+   ],
+   "q": "בתצפית מהר אבנון: מה מסומן 1?",
+   "img": "img/id-bigcrater-avnon.jpg",
+   "options": [
+    "נחל חתירה במוצא המכתש",
+    "נחל צין",
+    "נחל רמון",
+    "נחל ממשית"
+   ],
+   "answer": 0,
+   "explain": "נחל חתירה יוצא מהמכתש הגדול.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-034",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater"
+   ],
+   "q": "בתצפית מהר אבנון: מה מסומן 2?",
+   "img": "img/id-bigcrater-avnon.jpg",
+   "options": [
+    "מצלעות המכתש",
+    "דיונות חול",
+    "הר געש",
+    "קיר האמוניטים"
+   ],
+   "answer": 0,
+   "explain": "שכבות קשות בדופן הנטויה נבלות למשולשים.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-035",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater"
+   ],
+   "q": "במרכז המכתש הגדול: מה הגבעות הכהות המסומנות 1?",
+   "img": "img/id-bigcrater-jurassic.jpg",
+   "options": [
+    "סלעי היורה",
+    "חבורת יהודה",
+    "חבורת הר הצופים",
+    "בזלת"
+   ],
+   "answer": 0,
+   "explain": "השכבות העתיקות ביותר במכתש, עם מאובני שוניות, קיפודי ים וצדפות.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "geo-summary-mc-036",
+   "type": "mc",
+   "topic": "craters",
+   "places": [
+    "big-crater"
+   ],
+   "q": "בדרך מהר אבנון למכתש: מה מסומן 1?",
+   "img": "img/id-bigcrater-sandstone.jpg",
+   "options": [
+    "אבן החול הוורדרדה של תצורת חתירה",
+    "סלעי היורה",
+    "צור משש",
+    "גבס"
+   ],
+   "answer": 0,
+   "explain": "הצבע בא מתחמוצות ברזל.",
+   "source": "geo-summary"
+  },
+  {
+   "id": "ramon2-mc-013",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במצפה רמון: מה מסומן 1?",
+   "img": "img/id-ramon-cliff.jpg",
+   "options": [
+    "מצוק המכתש",
+    "שן רמון",
+    "הר ארדון",
+    "נחל רמון"
+   ],
+   "answer": 0,
+   "explain": "מצוקי המכתש בנויים מהגיר והדולומיט הקשים של חבורת יהודה.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-014",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה מסומן 1 באופק?",
+   "img": "img/id-ramon-hararim.jpg",
+   "options": [
+    "כרבולת חררים",
+    "הר ארדון",
+    "שן רמון",
+    "קרני רמון"
+   ],
+   "answer": 0,
+   "explain": "כך סימן המדריך בתצפית.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-015",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה ההר הכהה המסומן 1?",
+   "img": "img/id-ramon-shen.jpg",
+   "options": [
+    "שן רמון",
+    "הר ארדון",
+    "גבעת הגברו",
+    "קרני רמון"
+   ],
+   "answer": 0,
+   "explain": "שן רמון היא פלוטון כהה ומשונן באמצע המכתש.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-016",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה מסומן 2, הפתח בקיר המכתש?",
+   "img": "img/id-ramon-shen.jpg",
+   "options": [
+    "מפער",
+    "גרבן",
+    "קער",
+    "לקוליט"
+   ],
+   "answer": 0,
+   "explain": "מפער הוא מקום שאין בו קיר שסוגר את המכתש, ונחל יוצא דרכו.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-017",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה מסומן 1?",
+   "img": "img/id-ramon-pitam.jpg",
+   "options": [
+    "מפער פיטם",
+    "שער רמון",
+    "שער נקרות",
+    "הר ארדון"
+   ],
+   "answer": 0,
+   "explain": "אחד המפערים הרבים של רמון.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-018",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה מסומן 1 (הקו האדום)?",
+   "img": "img/id-ramon-stream.jpg",
+   "options": [
+    "נחל רמון",
+    "נחל נקרות",
+    "נחל צין",
+    "נחל חתירה"
+   ],
+   "answer": 0,
+   "explain": "נחל רמון יוצא מהמכתש דרך שער רמון.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-019",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "במכתש רמון: מה האזור הכהה המסומן 2?",
+   "img": "img/id-ramon-stream.jpg",
+   "options": [
+    "שכבות היורה",
+    "חבורת יהודה",
+    "בזלת",
+    "תצורת חצבה"
+   ],
+   "answer": 0,
+   "explain": "בתוך המכתש נחשפות השכבות העתיקות, מהיורה ומהטריאס.",
+   "source": "tour-ramon2"
+  },
+  {
+   "id": "ramon2-mc-020",
+   "type": "mc",
+   "topic": "ramon",
+   "places": [
+    "ramon"
+   ],
+   "q": "ליד עין סהרונים: מה מסומן 1?",
+   "img": "img/id-saharonim-fault.jpg",
+   "options": [
+    "השבר בקצה המכתש",
+    "מפער",
+    "קיר האמוניטים",
+    "לקוליט"
+   ],
+   "answer": 0,
+   "explain": "שבר או נטייה תלולה חוסמים את מי התהום ומכריחים אותם לעלות, וכך נובע המעיין.",
+   "source": "tour-ramon2"
   }
  ]
 }
