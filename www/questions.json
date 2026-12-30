@@ -1,6 +1,6 @@
 {
- "version": 13,
- "updated": "2026-12-24",
+ "version": 14,
+ "updated": "2026-12-30",
  "topics": [
   {
    "id": "basics",
@@ -211,6 +211,41 @@
    "id": "david-debate",
    "name": "הפולמוס הארכיאולוגי על דוד ושלמה",
    "group": "ארכיאולוגיה, היסטוריה ומקרא"
+  },
+  {
+   "id": "flora-intro",
+   "name": "מהי בוטניקה, מיון ומושג המין",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-seedless",
+   "name": "אצות, חזזיות, טחבים ושרכים",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-seed",
+   "name": "חשופי זרע ומכוסי זרע",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-structure",
+   "name": "עלה, גזע ומחזור החיים",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-flower",
+   "name": "הפרח וההאבקה",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-fruit",
+   "name": "סוגי פירות והפצת זרעים",
+   "group": "הצומח בארץ ישראל"
+  },
+  {
+   "id": "flora-families",
+   "name": "משפחות, אלונים וסיפורי צמחים",
+   "group": "הצומח בארץ ישראל"
   }
  ],
  "places": [
@@ -436,6 +471,10 @@
   {
    "id": "first-temple",
    "name": "שיעור מבוא לתולדות ארץ ישראל בימי בית ראשון (ד\"ר דורון שר-אבי)"
+  },
+  {
+   "id": "botany-summary",
+   "name": "סיכום הצומח בארץ ישראל ומבוא לבוטניקה (אביחי בנימיני)"
   }
  ],
  "questions": [
@@ -24680,6 +24719,3147 @@
    "answer": 0,
    "explain": "אחריה ירושלים וקיאפה, ואחר כך בית שמש, לכיש, ערד ובאר שבע.",
    "source": "first-temple"
+  },
+  {
+   "id": "botany-mc-001",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מה תפקיד הצמחים בפירמידת המזון?",
+   "options": [
+    "יצרנים",
+    "צמחונים",
+    "טורפים",
+    "מפרקים"
+   ],
+   "answer": 0,
+   "explain": "הם הופכים אנרגיית אור, מים ופחמן דו-חמצני לפחמימות, ועליהם נשענת כל הפירמידה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-002",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מאילו חומרי גלם יוצר הצמח סוכר בפוטוסינתזה?",
+   "options": [
+    "מים ופחמן דו-חמצני",
+    "חמצן ומים",
+    "עמילן וחמצן",
+    "תאית ומלחים"
+   ],
+   "answer": 0,
+   "explain": "האנרגיה לתהליך מגיעה מהאור.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-003",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "ממה בנוי דופן התא של הצמח?",
+   "options": [
+    "תאית (צלולוז)",
+    "עמילן",
+    "כיטין",
+    "חלבון"
+   ],
+   "answer": 0,
+   "explain": "רב-סוכר קשיח שמשמש שלד לעלה, לגבעול ולגזע.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-004",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "באיזה חומר אוגר הצמח סוכר עודף?",
+   "options": [
+    "עמילן",
+    "תאית",
+    "כיטין",
+    "שרף"
+   ],
+   "answer": 0,
+   "explain": "נאגר בשורשים, בעלים, בפירות ובמיוחד בפקעות ובבצלים. לזכור: תאית לבנייה, עמילן לאגירה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-005",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "איך קוראים בתזונה לתאית?",
+   "options": [
+    "סיבים תזונתיים",
+    "פחמימות פשוטות",
+    "שומן צמחי",
+    "ויטמינים"
+   ],
+   "answer": 0,
+   "explain": "הפרה, לעומתנו, מפרקת תאית בעזרת הכרס, החיידקים והעלאת הגרה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-006",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מהו החומר העיקרי בדופן התא של פטריות?",
+   "options": [
+    "כיטין",
+    "תאית",
+    "עמילן",
+    "סידן"
+   ],
+   "answer": 0,
+   "explain": "גם לפטריות ולחיידקים יש דופן תא, אבל לא מתאית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-007",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מהי השיטה הבינומית?",
+   "options": [
+    "לכל יצור שם בן שתי מילים: סוג ומין",
+    "חלוקת הטבע לשתי ממלכות",
+    "חלוקת הצמחים לזכר ונקבה",
+    "שם אחד בעברית ואחד בלטינית"
+   ],
+   "answer": 0,
+   "explain": "\"בי\" פירושו שתיים. למשל אלון (סוג) מצוי (מין).",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-008",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מי יצר את שיטת המיון והשמות שמשמשת עד היום?",
+   "options": [
+    "קרל לינאוס",
+    "צ'רלס דרווין",
+    "הנרי בייקר טריסטראם",
+    "אהרן אהרנסון"
+   ],
+   "answer": 0,
+   "explain": "רופא ובוטנאי שוודי, 1707 עד 1778.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-009",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מה שם ספרו של לינאוס שהוזכר בשיעור?",
+   "options": [
+    "סיסטמה נטורה (Systema Naturae)",
+    "מוצא המינים",
+    "היסטוריה נטורליס",
+    "פלורה פלשתינה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-010",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מהו טקסון?",
+   "options": [
+    "יחידה כלשהי במערכת המיון, בכל דרגה",
+    "מין שנכחד",
+    "צמח שעבר תרבות",
+    "השם הלטיני של המשפחה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-011",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מה הסדר הנכון בסולם המיון, מהגדול לקטן?",
+   "options": [
+    "ממלכה, מערכה, מחלקה, סדרה, משפחה, סוג, מין",
+    "ממלכה, מחלקה, מערכה, משפחה, סדרה, סוג, מין",
+    "ממלכה, מערכה, סדרה, מחלקה, סוג, משפחה, מין",
+    "מערכה, ממלכה, מחלקה, סדרה, משפחה, מין, סוג"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-012",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "בשם \"נורית אסיה\", מה מציינת המילה \"נורית\"?",
+   "options": [
+    "את הסוג",
+    "את המין",
+    "את המשפחה",
+    "את הסדרה"
+   ],
+   "answer": 0,
+   "explain": "המילה הראשונה היא הסוג, והשנייה היא המין.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-013",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "לאיזו משפחה שייכת הנימפאה התכולה?",
+   "options": [
+    "נופריים",
+    "נוריתיים",
+    "אלוניים",
+    "מורכבים"
+   ],
+   "answer": 0,
+   "explain": "קרוב משפחתה הוא נופר צהוב.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-014",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "היכן אפשר לראות היום נימפאה תכולה בטבע?",
+   "options": [
+    "במקורות הירקון",
+    "בנחל צין",
+    "בברכות החוף של אילת",
+    "בעין סהרונים"
+   ],
+   "answer": 0,
+   "explain": "גדלה בעבר במקורות מים נקיים, שרובם הזדהמו. היא בסכנת הכחדה חמורה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-015",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "איזה צמח שייך למשפחת הנוריתיים?",
+   "options": [
+    "כלנית",
+    "רקפת",
+    "חרצית",
+    "מרווה"
+   ],
+   "answer": 0,
+   "explain": "גם בר-נורית שייכת למשפחה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-016",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "במה חריגה נורית אסיה בין הנוריות בעולם?",
+   "options": [
+    "היא אדומה, וכמעט כל השאר צהובות או לבנות",
+    "היא מעוצה",
+    "היא פורחת בסוף הקיץ",
+    "היא גדלה רק במים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-017",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מהו מין, לפי ההגדרה שבשיעור?",
+   "options": [
+    "קבוצת יצורים שיכולים להעמיד יחד צאצאים פוריים",
+    "קבוצת יצורים שחיים באותו אזור",
+    "קבוצת יצורים בעלי צבע ומראה זהים",
+    "קבוצת סוגים קרובים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-018",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "מה ההבדל בין גזע או זן לבין תת-מין?",
+   "options": [
+    "גזע וזן יצר האדם, ותת-מין נוצר בטבע",
+    "גזע הוא מין נפרד, ותת-מין לא",
+    "תת-מין אינו פורה",
+    "אין הבדל, אלה שמות נרדפים"
+   ],
+   "answer": 0,
+   "explain": "כל גזעי הכלבים הם מין אחד, תוצר של ברירה מלאכותית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-019",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "העורב האפור באירופה ובישראל נבדל מעט במראה. לאיזה מושג זו דוגמה?",
+   "options": [
+    "תת-מין",
+    "זן",
+    "סוג",
+    "מין חדש"
+   ],
+   "answer": 0,
+   "explain": "הבדלים קלים בין אוכלוסיות טבעיות שעדיין מתרבות זו עם זו.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-020",
+   "type": "mc",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "איזה מאלה עוזר לחוקרים למיין יצורים, לפי המצגת?",
+   "options": [
+    "דנ\"א ומאובנים",
+    "גובה הצמח בלבד",
+    "השם העממי",
+    "השימוש החקלאי"
+   ],
+   "answer": 0,
+   "explain": "גם מורפולוגיה, התפתחות עוברית, אנטומיה משווה ותפוצה גאוגרפית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-001",
+   "type": "tf",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "הפרה מצליחה להפיק אנרגיה מתאית בעזרת הכרס, החיידקים והעלאת הגרה.",
+   "answer": true,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-002",
+   "type": "tf",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "\"סוג\" היא דרגה גדולה יותר מ\"משפחה\" בסולם המיון.",
+   "answer": false,
+   "explain": "הסדר הוא משפחה, סוג, מין.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-003",
+   "type": "tf",
+   "topic": "flora-intro",
+   "places": [],
+   "q": "כל גזעי הכלבים שייכים לאותו מין.",
+   "answer": true,
+   "explain": "הם נוצרו בברירה מלאכותית בידי האדם.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-021",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מהן שלוש \"הקפיצות הגדולות\" בהתפתחות הצומח, לפי הסדר?",
+   "options": [
+    "צינורות הובלה, זרע, פרח ופרי",
+    "זרע, צינורות הובלה, פרח ופרי",
+    "פרח ופרי, זרע, צינורות הובלה",
+    "שורש, אצטרובל, נבג"
+   ],
+   "answer": 0,
+   "explain": "הן מופיעות בשרכים, בחשופי הזרע ובמכוסי הזרע.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-022",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "בסולם התפתחות הצומח: איזה חידוש מסומן 1, במעבר אל השרכים?",
+   "img": "img/flora-ladder.svg",
+   "options": [
+    "צינורות הובלה",
+    "זרע",
+    "פרח ופרי",
+    "פוטוסינתזה"
+   ],
+   "answer": 0,
+   "explain": "בזכותם השרכים יכולים לגדול לגובה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-023",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "בסולם התפתחות הצומח: איזה חידוש מסומן 2, במעבר אל חשופי הזרע?",
+   "img": "img/flora-ladder.svg",
+   "options": [
+    "זרע",
+    "צינורות הובלה",
+    "פרח ופרי",
+    "נבגים"
+   ],
+   "answer": 0,
+   "explain": "הזרע הוא עובר מוכן עם מאגר מזון והגנה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-024",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "בסולם התפתחות הצומח: איזה חידוש מסומן 3, במעבר אל מכוסי הזרע?",
+   "img": "img/flora-ladder.svg",
+   "options": [
+    "פרח ופרי",
+    "זרע",
+    "צינורות הובלה",
+    "אצטרובל"
+   ],
+   "answer": 0,
+   "explain": "הזרע עטוף, והפרי מתפתח מהשחלה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-025",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מה ההבדל העיקרי בין נבג לזרע?",
+   "options": [
+    "נבג הוא תא בודד, וזרע הוא עובר עם מאגר מזון והגנה",
+    "נבג גדול יותר מזרע",
+    "נבג נוצר רק בפרחים",
+    "זרע מופץ רק ברוח, ונבג רק במים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-026",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מיהם \"צמחי היצע\"?",
+   "options": [
+    "אצות וחזזיות",
+    "טחבים ושרכים",
+    "חשופי הזרע",
+    "צמחים שרועים"
+   ],
+   "answer": 0,
+   "explain": "מבנה פשוט, בלי חלוקה לשורש, גבעול ועלים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-027",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "איזו קבוצה של צמחי נצר עדיין חסרה רקמות הובלה?",
+   "options": [
+    "טחבים",
+    "שרכים",
+    "חשופי זרע",
+    "מכוסי זרע"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-028",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "חזזית היא סימביוזה בין אילו שני יצורים?",
+   "options": [
+    "אצה ופטרייה",
+    "טחב ופטרייה",
+    "אצה וטחב",
+    "שרך וחיידק"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-029",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מה תורמת האצה לחזזית?",
+   "options": [
+    "מזון, בעזרת פוטוסינתזה",
+    "הגנה מהתייבשות",
+    "אחיזה בסלע",
+    "הפצת זרעים"
+   ],
+   "answer": 0,
+   "explain": "הפטרייה עוטפת אותה ומגינה עליה מהתייבשות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-030",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "חתך סכמטי בחזזית: מהי השכבה המסומנת 2?",
+   "img": "img/flora-lichen.svg",
+   "options": [
+    "שכבת האצות",
+    "קליפה פטרייתית",
+    "מדולה",
+    "מנבגים"
+   ],
+   "answer": 0,
+   "explain": "כאן מתבצעת הפוטוסינתזה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-031",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "חתך סכמטי בחזזית: ממה עשויה הקליפה המסומנת 1?",
+   "img": "img/flora-lichen.svg",
+   "options": [
+    "פטרייה",
+    "אצות",
+    "תאית של טחב",
+    "שעם"
+   ],
+   "answer": 0,
+   "explain": "הקליפה שומרת על האצות מהתייבשות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-032",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "חתך סכמטי בחזזית: מהו האזור הפנימי המסומן 3?",
+   "img": "img/flora-lichen.svg",
+   "options": [
+    "מדולה, ממקור פטרייתי",
+    "שכבת האצות",
+    "צינורות עצה",
+    "קופסיות"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-033",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "למה החזזיות נקראות \"צמחי חלוץ\"?",
+   "options": [
+    "הן הראשונות להתיישב בשטח שהתפנה",
+    "הן הראשונות לפרוח בחורף",
+    "הן הצמחים הקדומים בעולם",
+    "הן גדלות מהר יותר מכל צמח"
+   ],
+   "answer": 0,
+   "explain": "אחרי שריפה, רעידת אדמה או עבודות עפר. הן מעשירות את הקרקע לבאים אחריהן.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-034",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מה משמשת החזזית כמדד ביולוגי?",
+   "options": [
+    "איכות האוויר",
+    "מליחות הקרקע",
+    "עומק מי התהום",
+    "גיל היער"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-035",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מה קורה לחזזית בקיץ הישראלי?",
+   "options": [
+    "היא נסגרת בקליפה אטומה ונראית מתה",
+    "היא פורחת",
+    "היא נושרת ומתחדשת מזרע",
+    "היא הופכת לטחב"
+   ],
+   "answer": 0,
+   "explain": "בגשם היא סופגת מים ומתעוררת.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-036",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מהי בדרך כלל ה\"חזזית\" שבהלכות אתרוג?",
+   "options": [
+    "פגיעה של כנימה",
+    "חזזית שיחנית",
+    "טחב כבד",
+    "אצה כחולית"
+   ],
+   "answer": 0,
+   "explain": "אין קשר לחזזית הבוטנית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-037",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "לשם מה משמשות חזזיות שיחניות במיני ישראל?",
+   "options": [
+    "עצים מיניאטוריים בדגמים",
+    "צביעת מבנים",
+    "בידוד גגות",
+    "סינון מים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-038",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "היכן נוצרים הנבגים בטחב?",
+   "options": [
+    "בקופסיות",
+    "במנבגים שבתחתית העלה",
+    "באצטרובל",
+    "בשחלה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-039",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מהן שתי הקבוצות של הטחבים?",
+   "options": [
+    "טחבי עלים וטחבי כבד",
+    "טחבי ים וטחבי יבשה",
+    "טחבי סלע וטחבי עץ",
+    "טחבי זכר וטחבי נקבה"
+   ],
+   "answer": 0,
+   "explain": "טחבי העלים נפוצים יותר. טחבי הכבד שטוחים ומרוחים על הקרקע.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-040",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מימין שרך ומשמאל טחב: מה מסומן 1?",
+   "img": "img/flora-moss-fern.svg",
+   "options": [
+    "קופסית עם נבגים",
+    "אצטרובל זכרי",
+    "ניצן פרח",
+    "תרמיל זרעים"
+   ],
+   "answer": 0,
+   "explain": "הגבעול והקופסית הם הספורופיט, הדור שיוצר את הנבגים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-041",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מימין שרך ומשמאל טחב: איזה דור של הטחב מסומן 2, הכרית הירוקה?",
+   "img": "img/flora-moss-fern.svg",
+   "options": [
+    "גמטופיט",
+    "ספורופיט",
+    "דור דיפלואידי",
+    "עובר"
+   ],
+   "answer": 0,
+   "explain": "מערך כרומוזומים יחיד, והוא נושא את איברי המין.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-042",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מימין שרך ומשמאל טחב: מהן הנקודות החומות המסומנות 3, בצד התחתון של עלה השרך?",
+   "img": "img/flora-moss-fern.svg",
+   "options": [
+    "מנבגים",
+    "כנימות",
+    "זרעים",
+    "פיוניות"
+   ],
+   "answer": 0,
+   "explain": "כאן נוצרים הנבגים. תחנת הדרכה יפה: להפוך עלה ולהראות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-043",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מהו גמטופיט?",
+   "options": [
+    "הדור שיוצר תאי מין",
+    "הדור שיוצר נבגים",
+    "מאגר המזון של הזרע",
+    "רקמת הובלה"
+   ],
+   "answer": 0,
+   "explain": "מערך הכרומוזומים שלו יחיד (הפלואידי).",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-044",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "למה השרכים גדלים לרוב בצל ובנחלים?",
+   "options": [
+    "הם זקוקים ללחות בשלב הרבייה",
+    "אין להם פוטוסינתזה",
+    "אין להם צינורות הובלה",
+    "הזרעים שלהם נישאים במים"
+   ],
+   "answer": 0,
+   "explain": "בשרכים תאי הזרע צריכים מים כדי להגיע לתא הנקבי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-045",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "איזה שרך פעיל כל השנה בפתחי מערות ובמעיינות?",
+   "options": [
+    "שערות שולמית",
+    "דנדנה רפואית",
+    "גריזית",
+    "שרביטן"
+   ],
+   "answer": 0,
+   "explain": "יש שם לחות תמידית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-046",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "איזה שרך של נקיקי סלעים מתקפל ומתייבש בקיץ ומתעורר בגשם?",
+   "options": [
+    "דנדנה רפואית",
+    "שערות שולמית",
+    "גריזית נאה",
+    "לוטוס מכסיף"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-047",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [
+    "gerizim"
+   ],
+   "q": "איזה שרך נדיר גדל בבורות ליד פסגת הר גריזים?",
+   "options": [
+    "גריזית נאה",
+    "שערות שולמית",
+    "דנדנה רפואית",
+    "קרקש קיליקי"
+   ],
+   "answer": 0,
+   "explain": "העלה שלו משולש ודמוי חץ.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-048",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "איפה אפשר למצוא עדות לאצות בחפירה ארכאולוגית?",
+   "options": [
+    "בנבגים שנשמרו בקרקע",
+    "בגלעינים שרופים",
+    "בפחם עץ",
+    "בציורי חרסים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-049",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מה ההבדל בין פלנקטון לבנטוס?",
+   "options": [
+    "פלנקטון נסחף במים, ובנטוס חי על הקרקעית",
+    "פלנקטון הוא בעל חיים, ובנטוס צמח",
+    "פלנקטון חי בנחלים, ובנטוס בים",
+    "פלנקטון רב-תאי, ובנטוס חד-תאי"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-050",
+   "type": "mc",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "מאיזו קבוצה התפתח הצומח העילאי, לפי המצגת?",
+   "options": [
+    "האצות הירוקיות",
+    "החזזיות",
+    "הפטריות",
+    "טחבי הכבד"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-004",
+   "type": "tf",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "לטחבים יש שורשים אמיתיים וצינורות הובלה.",
+   "answer": false,
+   "explain": "הם סופגים מים ישירות דרך המעטפת.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-005",
+   "type": "tf",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "החזזית גדלה לאט מאוד, וגילה עשוי להגיע לאלפי שנים.",
+   "answer": true,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-006",
+   "type": "tf",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "לשרכים יש פרחים קטנים בצד התחתון של העלה.",
+   "answer": false,
+   "explain": "אלה מנבגים. השרכים מתרבים בנבגים ואין להם פרחים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-007",
+   "type": "tf",
+   "topic": "flora-seedless",
+   "places": [],
+   "q": "בעבר היו על כדור הארץ יערות של עצי שרכים.",
+   "answer": true,
+   "explain": "חלק מהמינים שרדו ואפשר לראותם בגנים בוטניים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-051",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "היכן נמצאת הביצית בחשופי הזרע?",
+   "options": [
+    "חשופה על האצטרובל",
+    "עטופה בשחלה",
+    "בתוך קופסית",
+    "בקצה השורש"
+   ],
+   "answer": 0,
+   "explain": "במכוסי הזרע היא עטופה בשחלה, שהופכת לפרי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-052",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איזה עץ שייך לחשופי הזרע?",
+   "options": [
+    "ברוש",
+    "אלון",
+    "חרוב",
+    "זית"
+   ],
+   "answer": 0,
+   "explain": "גם אורן וארז.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-053",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "מהי האבקה הצהובה שמופיעה באביב על שלוליות מתחת לאורנים?",
+   "options": [
+    "אבקה מהאצטרובלים הזכריים",
+    "נבגי טחב",
+    "אבק מדברי",
+    "זרעי אורן"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-054",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איך נראה האצטרובל הזכרי של האורן?",
+   "options": [
+    "קטן, צהוב, מתפורר ונושר מוקדם",
+    "גדול ועצי",
+    "אדום ובשרני",
+    "זקוף וסגור שנים"
+   ],
+   "answer": 0,
+   "explain": "האצטרובל הנקבי הוא זה שגדל והופך לאצטרובל העצי המוכר.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-055",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "למה האצטרובלים הנקביים נמצאים לרוב גבוה בעץ והזכריים נמוך?",
+   "options": [
+    "כדי לצמצם האבקה עצמית",
+    "כדי שציפורים לא יאכלו אותם",
+    "כדי שיתייבשו מהר",
+    "כדי לקבל יותר שמש"
+   ],
+   "answer": 0,
+   "explain": "האבקה עצמית פוגעת בגיוון הגנטי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-056",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "כמה זמן עובר מההפריה עד לזרע בשל באורן?",
+   "options": [
+    "שנה עד שנה וחצי",
+    "שבועיים",
+    "כשלושה חודשים",
+    "עשר שנים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-057",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "מהו צנובר?",
+   "options": [
+    "הזרע של האורן",
+    "הפרי של הברוש",
+    "האצטרובל הזכרי",
+    "גידול שנוצר מעקיצה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-058",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "מאיזה אורן מגיעים צנוברי המאכל הגדולים?",
+   "options": [
+    "אורן הסלע",
+    "אורן ירושלים",
+    "אורן קנרי",
+    "ארז הלבנון"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-059",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "באיזה גיל מתחיל ארז להניב אצטרובלים?",
+   "options": [
+    "20 עד 30",
+    "4 עד 5",
+    "שנה",
+    "מעל 100"
+   ],
+   "answer": 0,
+   "explain": "אורן, לעומתו, מניב כבר בגיל 4 עד 5.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-060",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איך עומדים האצטרובלים של הארז?",
+   "options": [
+    "זקופים על הענף",
+    "תלויים כלפי מטה",
+    "צמודים לגזע",
+    "בתוך עלי גביע"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-061",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איזה צמח הוא חשוף זרע שאינו מחטני?",
+   "options": [
+    "שרביטן",
+    "אורן קנרי",
+    "ברוש",
+    "ארז הימלאיה"
+   ],
+   "answer": 0,
+   "explain": "מבני הזרע האדומים שלו נראים כמו פרי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-062",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "מאיזה חלק של הפרח מתפתח הפרי?",
+   "options": [
+    "מהשחלה",
+    "מהאבקנים",
+    "מהצלקת",
+    "מעלי הגביע"
+   ],
+   "answer": 0,
+   "explain": "לעיתים משתתפים גם חלקים אחרים של הפרח.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-063",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "אילו שלושה יתרונות נותן הפרי לזרע?",
+   "options": [
+    "הזנה, הפצה והגנה",
+    "פוטוסינתזה, הובלה ואגירה",
+    "האבקה, הפריה ונביטה",
+    "צל, חום ולחות"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-064",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "כמה פסיגים יש בזרע של צמח דו-פסיגי?",
+   "options": [
+    "שניים",
+    "אחד",
+    "שלושה",
+    "ארבעה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-065",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "בפרח 6 עלי עטיף, ובעלה עורקים מקבילים. לאיזו קבוצה הצמח שייך?",
+   "options": [
+    "חד-פסיגיים",
+    "דו-פסיגיים",
+    "חשופי זרע",
+    "שרכים"
+   ],
+   "answer": 0,
+   "explain": "חלקי הפרח בכפולות של 3 ועורקים מקבילים הם סימנים של חד-פסיגיים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-066",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איזו קבוצה מתוארת בעמודה 1: עורקי עלה מקבילים, פרח בכפולות של 3 וצרורות הובלה מפוזרים?",
+   "img": "img/flora-mono-di.svg",
+   "options": [
+    "חד-פסיגיים",
+    "דו-פסיגיים",
+    "חשופי זרע",
+    "שרכים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-067",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "איזו קבוצה מתוארת בעמודה 2: עורקים מסתעפים, פרח בן 5 חלקים וצרורות הובלה בטבעת?",
+   "img": "img/flora-mono-di.svg",
+   "options": [
+    "דו-פסיגיים",
+    "חד-פסיגיים",
+    "טחבים",
+    "חשופי זרע"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-068",
+   "type": "mc",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "מהן שלוש המערכות של חשופי הזרע לפי המצגת?",
+   "options": [
+    "ציקסניים, אצטרובלניים ושרביטניים",
+    "אורניים, ברושיים וארזיים",
+    "מצליבים, שפתניים ומורכבים",
+    "טחבים, שרכים ומחטניים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-008",
+   "type": "tf",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "לחשופי הזרע יש פרי שמגן על הזרע.",
+   "answer": false,
+   "explain": "הזרע חשוף על קשקשי האצטרובל, בלי שחלה ובלי פרי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-009",
+   "type": "tf",
+   "topic": "flora-seed",
+   "places": [],
+   "q": "בצמחי הזרע תא הזרע לא זקוק למים חיצוניים כדי להגיע לביצית.",
+   "answer": true,
+   "explain": "האבקה עוברת ברוח או בעזרת בעלי חיים, והשלב המימי מתרחש בתוך הצמח.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-069",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "למה רוב הצמחים בישראל חד-שנתיים?",
+   "options": [
+    "הם מנצלים את החורף ומתים לפני הקיץ היבש",
+    "הקרקע דלה בעמילן",
+    "אין מספיק מאביקים",
+    "בעלי חיים אוכלים את הרב-שנתיים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-070",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "כמה מיני צמחים יש בישראל בקירוב?",
+   "options": [
+    "3,000",
+    "300",
+    "10,000",
+    "30,000"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-071",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "ממה ניזון הנבט בתחילת דרכו?",
+   "options": [
+    "ממאגר המזון של הזרע",
+    "מפוטוסינתזה בלבד",
+    "מחומר רקוב בקרקע",
+    "מצמח האם"
+   ],
+   "answer": 0,
+   "explain": "לכן פסיגי השעועית מצטמקים ונעלמים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-072",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מה שולח העובר כלפי מטה בזמן הנביטה?",
+   "options": [
+    "שורשון",
+    "ניצרון",
+    "נחשון",
+    "פסיג"
+   ],
+   "answer": 0,
+   "explain": "הניצרון צומח כלפי מעלה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-073",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מתי בשנה מתרחשת עיקר הצמיחה של צמח חד-שנתי בארץ?",
+   "options": [
+    "בחורף",
+    "בקיץ",
+    "בסתיו לפני הגשם",
+    "בסוף האביב"
+   ],
+   "answer": 0,
+   "explain": "באביב באים הפריחה, ההאבקה, הפירות והזרעים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-074",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "דרך מה נכנס פחמן דו-חמצני לעלה?",
+   "options": [
+    "פיוניות",
+    "יונקות",
+    "צינורות העצה",
+    "פסיגים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-075",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איזה חלק בשורש קולט מים?",
+   "options": [
+    "יונקות",
+    "פיוניות",
+    "עלי לוואי",
+    "קמביום"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-076",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מה תפקיד השיפה?",
+   "options": [
+    "הובלת סוכרים מהעלים לשאר הצמח",
+    "העלאת מים מהשורש",
+    "קליטת אור",
+    "אחיזה בקרקע"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-077",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מהו הקמביום?",
+   "options": [
+    "שכבת הגידול שמייצרת את העצה והשיפה",
+    "השכבה החיצונית של הקליפה",
+    "מרכז הגזע",
+    "רקמת אגירת העמילן"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-078",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "חתך רוחב סכמטי בגזע עץ: מה מסומן 1?",
+   "img": "img/flora-trunk.svg",
+   "options": [
+    "ליבה",
+    "עצה",
+    "שיפה",
+    "קמביום"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-079",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "חתך רוחב סכמטי בגזע עץ: מה מסומן 2?",
+   "img": "img/flora-trunk.svg",
+   "options": [
+    "עצה",
+    "שיפה",
+    "פרידרם",
+    "קמביום"
+   ],
+   "answer": 0,
+   "explain": "מעלה מים ומומסים מהשורש.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-080",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "חתך רוחב סכמטי בגזע עץ: מה מסומן 3?",
+   "img": "img/flora-trunk.svg",
+   "options": [
+    "קמביום",
+    "ליבה",
+    "עצה",
+    "פרידרם"
+   ],
+   "answer": 0,
+   "explain": "שכבת גידול דקה שמייצרת עצה כלפי פנים ושיפה כלפי חוץ.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-081",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "חתך רוחב סכמטי בגזע עץ: מה מסומן 4?",
+   "img": "img/flora-trunk.svg",
+   "options": [
+    "שיפה",
+    "עצה",
+    "ליבה",
+    "קמביום"
+   ],
+   "answer": 0,
+   "explain": "מובילה סוכרים מהעלים. יחד עם הפרידרם היא הקליפה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-082",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "חתך רוחב סכמטי בגזע עץ: מה מסומן 5?",
+   "img": "img/flora-trunk.svg",
+   "options": [
+    "פרידרם",
+    "שיפה",
+    "קמביום",
+    "עצה"
+   ],
+   "answer": 0,
+   "explain": "החלק החיצוני של הקליפה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-083",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איך מבחינים בוודאות בין עלה פשוט לעלעל של עלה מורכב?",
+   "options": [
+    "לפי מיקום הניצן",
+    "לפי צבע העלה",
+    "לפי גודל העלה",
+    "לפי הריח"
+   ],
+   "answer": 0,
+   "explain": "ניצן נמצא בבסיס העלה כולו, ולא בבסיס העלעלים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-084",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "בתרשים עלה מורכב על ענף: ליד איזה מספר יימצא הניצן?",
+   "img": "img/flora-leaf-bud.svg",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "רק בבסיס הפטוטרת הראשית, ולא ליד העלעלים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-085",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איזה סוג עלה מסומן 1?",
+   "img": "img/flora-leaf-types.svg",
+   "options": [
+    "עלה פשוט",
+    "עלה מורכב מנוצה",
+    "עלה מורכב מאוצבע",
+    "פסיג"
+   ],
+   "answer": 0,
+   "explain": "פטוטרת אחת ומטרף אחד.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-086",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איזה סוג עלה מסומן 2?",
+   "img": "img/flora-leaf-types.svg",
+   "options": [
+    "עלה מורכב מנוצה",
+    "עלה מורכב מאוצבע",
+    "עלה פשוט מפורץ",
+    "עלה סרגלי"
+   ],
+   "answer": 0,
+   "explain": "העלעלים מסודרים משני צדי ציר אחד.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-087",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איזה סוג עלה מסומן 3?",
+   "img": "img/flora-leaf-types.svg",
+   "options": [
+    "עלה מורכב מאוצבע",
+    "עלה מורכב מנוצה",
+    "עלה פשוט שלם",
+    "עלה גלילי"
+   ],
+   "answer": 0,
+   "explain": "כל העלעלים יוצאים מנקודה אחת, כמו אצבעות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-088",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "לאיזה עץ יש עלה מורכב?",
+   "options": [
+    "חרוב",
+    "אלון",
+    "זית",
+    "אקליפטוס"
+   ],
+   "answer": 0,
+   "explain": "גם לאלה ולסיגלון.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-089",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "לאיזה עץ יש עלה פשוט?",
+   "options": [
+    "זית",
+    "אלה",
+    "חרוב",
+    "סיגלון"
+   ],
+   "answer": 0,
+   "explain": "גם לאלון ולאקליפטוס.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-090",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "איך נקרא גוף העלה, החלק השטוח?",
+   "options": [
+    "מטרף",
+    "פטוטרת",
+    "עלה לוואי",
+    "עטיף"
+   ],
+   "answer": 0,
+   "explain": "הפטוטרת מחברת אותו לגבעול.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-091",
+   "type": "mc",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מהם עלי לוואי?",
+   "options": [
+    "עלים קטנים ושונים בבסיס העלה",
+    "העלים הראשונים של הנבט",
+    "עלי הכותרת החיצוניים",
+    "עלעלים של עלה מורכב"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-010",
+   "type": "tf",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "קוץ וקנוקנת הם דוגמאות לתפקידים נוספים שעלה יכול למלא: הגנה ואחיזה.",
+   "answer": true,
+   "explain": "עלה יכול גם לאגור עמילן ולמשוך מאביקים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-011",
+   "type": "tf",
+   "topic": "flora-structure",
+   "places": [],
+   "q": "מסוכן לישון בחדר סגור עם צמחים, כי הם גוזלים את החמצן.",
+   "answer": false,
+   "explain": "לפי השיעור אין סיבה לחשוש.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-092",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 1?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "צלקת",
+    "עמוד עלי",
+    "מאבק",
+    "עלה כותרת"
+   ],
+   "answer": 0,
+   "explain": "קולטת את גרגירי האבקה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-093",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 2?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "עמוד עלי",
+    "שחלה",
+    "זיר",
+    "עלה גביע"
+   ],
+   "answer": 0,
+   "explain": "מחבר בין הצלקת לשחלה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-094",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 3?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "שחלה",
+    "מאבק",
+    "עלה כותרת",
+    "צלקת"
+   ],
+   "answer": 0,
+   "explain": "מכילה את הביציות והופכת לפרי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-095",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 4?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "מאבק",
+    "זיר",
+    "עלה גביע",
+    "עמוד עלי"
+   ],
+   "answer": 0,
+   "explain": "כאן נוצרים גרגירי האבקה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-096",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 5?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "זיר",
+    "עלה כותרת",
+    "צלקת",
+    "שחלה"
+   ],
+   "answer": 0,
+   "explain": "נושא את המאבק. יחד הם האבקן.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-097",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 6?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "עלה כותרת",
+    "עלה גביע",
+    "עמוד עלי",
+    "מאבק"
+   ],
+   "answer": 0,
+   "explain": "מושך חרקים, לעיתים עם צוף וריח.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-098",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חתך סכמטי בפרח: מה מסומן 7?",
+   "img": "img/flora-flower.svg",
+   "options": [
+    "עלה גביע",
+    "צלקת",
+    "שחלה",
+    "זיר"
+   ],
+   "answer": 0,
+   "explain": "מגן על הניצן.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-099",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "ממה התפתחו כל חלקי הפרח?",
+   "options": [
+    "מעלים שהשתנו",
+    "מגבעולים",
+    "משורשים",
+    "מזרעים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-100",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מהו האיבר הנקבי בפרח?",
+   "options": [
+    "עלי",
+    "אבקן",
+    "גביע",
+    "זיר"
+   ],
+   "answer": 0,
+   "explain": "הוא כולל שחלה, עמוד עלי וצלקת.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-101",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איך נקרא הצינור שגרגיר האבקה שולח אל הביצית?",
+   "options": [
+    "נחשון",
+    "שורשון",
+    "זיר",
+    "פטוטרת"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-102",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מהו עטיף?",
+   "options": [
+    "הכותרת והגביע יחד",
+    "האבקנים יחד",
+    "הקליפה של הפרי",
+    "העלים שבבסיס הענף"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-103",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "באיזה פרי יש ביצית אחת בלבד בשחלה?",
+   "options": [
+    "זית",
+    "רימון",
+    "דלעת",
+    "אבטיח"
+   ],
+   "answer": 0,
+   "explain": "גם במנגו. בדלעת וברימון יש אלפים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-104",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איך נקרא צמח שבו פרחי זכר ופרחי נקבה נפרדים אבל על אותו עץ?",
+   "options": [
+    "חד-מיני, חד-ביתי",
+    "חד-מיני, דו-ביתי",
+    "דו-מיני",
+    "עקר"
+   ],
+   "answer": 0,
+   "explain": "למשל אלון ואורן.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-105",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איזה עץ הוא דו-ביתי, עם עצי זכר ועצי נקבה נפרדים?",
+   "options": [
+    "חרוב",
+    "שקד",
+    "אלון",
+    "אורן"
+   ],
+   "answer": 0,
+   "explain": "גם אלה ותמר.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-106",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "באיזה צמח הזכר והנקבה נמצאים באותו פרח?",
+   "options": [
+    "כלנית",
+    "תמר",
+    "חרוב",
+    "אלון"
+   ],
+   "answer": 0,
+   "explain": "דו-מיני, כמו רוב הצמחים. גם שקדייה וצבעוני.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-107",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "חרוב שלכם מעולם לא הניב חרובים. מה ההסבר הסביר לפי השיעור?",
+   "options": [
+    "זה עץ זכר",
+    "הוא חד-ביתי",
+    "אין לו עלים מורכבים",
+    "הוא חשוף זרע"
+   ],
+   "answer": 0,
+   "explain": "בעץ דו-ביתי רק הנקבה נותנת פרי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-108",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איך נראה פרח שמואבק ברוח?",
+   "options": [
+    "בלי כותרת בולטת ובלי ריח, עם הרבה אבקה",
+    "אדום ובולט עם הרבה צוף",
+    "ריחני עם משטח נחיתה",
+    "גדול ונפתח בלילה"
+   ],
+   "answer": 0,
+   "explain": "למשל דגניים כמו חיטה ותירס.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-109",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מי מאביקה את הרנוג השיטים?",
+   "options": [
+    "הצופית",
+    "דבורת הדבש",
+    "הרוח",
+    "עטלף"
+   ],
+   "answer": 0,
+   "explain": "פרחיו האדומים מושכים אותה, והאבקה נדבקת למקורה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-110",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מה גרם לצופית להתפשט מנאות המדבר צפונה?",
+   "options": [
+    "נטיעת הגינות",
+    "התחממות מי הים",
+    "ייבוש החולה",
+    "כריתת השיטים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-111",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איך עוברת האבקה של המרווה אל הדבורה?",
+   "options": [
+    "האבקנים יורדים כמנוף על גבה",
+    "הפרח נסגר עליה",
+    "האבקה נורית בלחץ",
+    "הדבורה נוגסת במאבק"
+   ],
+   "answer": 0,
+   "explain": "הדבורה נוחתת על השפה התחתונה. בפרח הבא הגב נוגע בצלקת.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-112",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איזה צמח מדברי נדיר גדל ליד בית הכנסת העתיק בעין גדי?",
+   "options": [
+    "צלף רותמי",
+    "הרנוג השיטים",
+    "יפרוק",
+    "קרקש צהוב"
+   ],
+   "answer": 0,
+   "explain": "מאביקות אותו ציפורי שיר קטנות נודדות, כמו סבכים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-113",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מהי \"תופעת הדגל\" בצמחים?",
+   "options": [
+    "עלים או חפים צבעוניים בראש התפרחת שמזמינים חרקים",
+    "פריחה המונית של מין אחד",
+    "עלים שזזים עם השמש",
+    "פרח שנפתח רק ברוח"
+   ],
+   "answer": 0,
+   "explain": "אין בהם איברי מין. דוגמאות: אזוביון דגול, נזמית לבנה ובוגנוויליה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-114",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "איזה צמח מדגים את תופעת הדגל?",
+   "options": [
+    "בוגנוויליה",
+    "כלנית",
+    "חרוב",
+    "חמציץ"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-115",
+   "type": "mc",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "מהו יתרון השלט הענק של \"דרום אדום\"?",
+   "options": [
+    "אלפי פרחים מאותו מין יחד בולטים למאביקים",
+    "הפרחים מצלים זה על זה",
+    "הזרעים נשמרים בקרקע",
+    "הרוח נחסמת"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-012",
+   "type": "tf",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "הצופית היא יונק דבש.",
+   "answer": false,
+   "explain": "יונק דבש הוא קוליברי, שאינו חי בארץ.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-013",
+   "type": "tf",
+   "topic": "flora-flower",
+   "places": [],
+   "q": "האבקה והפצת זרעים הן שני שמות לאותו תהליך.",
+   "answer": false,
+   "explain": "האבקה היא העברת גרגירי האבקה אל הצלקת. הפצה היא העברת הזרע המוכן למקום חדש.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-116",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "חתך סכמטי בבית גלעין: מה מסומן 3?",
+   "img": "img/flora-drupe.svg",
+   "options": [
+    "הגלעין הקשיח",
+    "הזרע",
+    "הציפה",
+    "הקליפה"
+   ],
+   "answer": 0,
+   "explain": "זו השכבה הפנימית של הפרי. הזרע נמצא בתוכה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-117",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "חתך סכמטי בבית גלעין: מה מסומן 4?",
+   "img": "img/flora-drupe.svg",
+   "options": [
+    "הזרע",
+    "הגלעין",
+    "הציפה",
+    "השחלה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-118",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "חתך סכמטי בבית גלעין: מה מסומן 2?",
+   "img": "img/flora-drupe.svg",
+   "options": [
+    "ציפה עסיסית",
+    "זרע",
+    "גלעין",
+    "קליפה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-119",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה פרי הוא בית גלעין?",
+   "options": [
+    "אפרסק",
+    "ענב",
+    "עגבנייה",
+    "פרג"
+   ],
+   "answer": 0,
+   "explain": "גם שזיף, משמש ודובדבן.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-120",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "לאיזה סוג פרי שייכים הענב, העגבנייה והתמר?",
+   "options": [
+    "ענבה",
+    "בית גלעין",
+    "הלקט",
+    "תרמיל"
+   ],
+   "answer": 0,
+   "explain": "פרי עסיסי שהזרעים בתוך הציפה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-121",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה סוג פרי מאפיין את הקטניות?",
+   "options": [
+    "תרמיל",
+    "הלקט",
+    "ענבה",
+    "כנפית"
+   ],
+   "answer": 0,
+   "explain": "פרי יבש שנפתח ומפזר את הזרעים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-122",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "לפרג, לחצב וללוטם פרי יבש שנפתח. איך הוא נקרא?",
+   "options": [
+    "הלקט",
+    "אגוז",
+    "מפרדת",
+    "בית גלעין"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-123",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה סוג פרי יש לחלמית (חוביזה)?",
+   "options": [
+    "מפרדת",
+    "תרמיל",
+    "ענבה",
+    "הלקט"
+   ],
+   "answer": 0,
+   "explain": "הפרי מתפרק כשהוא יבש, וכל חלק נושא זרע.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-124",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מהו פרי קיבוצי?",
+   "options": [
+    "פרי שנוצר מתפרחת שלמה",
+    "פרי עם הרבה זרעים",
+    "כמה פרודות על מצעית אחת",
+    "פירות שגדלים באשכול"
+   ],
+   "answer": 0,
+   "explain": "למשל תות עץ, תאנה ואננס.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-125",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה פרי הוא קיבוצי?",
+   "options": [
+    "אננס",
+    "מלפפון",
+    "מנגו",
+    "שזיף"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-126",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה פרי הוא מקובץ: פרודות רבות על מצעית אחת?",
+   "options": [
+    "פטל",
+    "תאנה",
+    "עגבנייה",
+    "שקד"
+   ],
+   "answer": 0,
+   "explain": "גם תות שדה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-127",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מהו פרי מדומה?",
+   "options": [
+    "פרי שנוצר גם מחלקי פרח שמחוץ לשחלה",
+    "פרי בלי זרעים",
+    "פרי רעיל שנראה אכיל",
+    "פרי של חשוף זרע"
+   ],
+   "answer": 0,
+   "explain": "למשל תפוח ותות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-128",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך מדגים הדו-פרק החופי פיזור סיכונים?",
+   "options": [
+    "זרע אחד עף ברוח, והשני נופל ליד צמח האם",
+    "הוא פורח פעמיים בשנה",
+    "יש לו פרחי זכר ונקבה",
+    "זרעיו נובטים בשנים שונות"
+   ],
+   "answer": 0,
+   "explain": "החלק האוורירי גם צף בים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-129",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "למה כדאי לצמח להפיץ את זרעיו רחוק ממנו?",
+   "options": [
+    "כדי שהצאצא לא יתחרה בו על אור ומשאבים",
+    "כדי למנוע האבקה",
+    "כדי שהזרע יתייבש",
+    "כדי להימנע מפוטוסינתזה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-130",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה מבנה שעוזר לעוף ברוח מסומן 1?",
+   "img": "img/flora-dispersal.svg",
+   "options": [
+    "כנף",
+    "ציצת שערות",
+    "מפוח",
+    "נזר"
+   ],
+   "answer": 0,
+   "explain": "כמו במילה סורית, באדר סורי ובמכנף נאה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-131",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה מבנה שעוזר לעוף ברוח מסומן 2?",
+   "img": "img/flora-dispersal.svg",
+   "options": [
+    "ציצת שערות",
+    "כנף",
+    "מפוח",
+    "צמח מתגלגל"
+   ],
+   "answer": 0,
+   "explain": "\"סבא פופו\". כמו בזקן הסב.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-132",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מבנה 3 הוא פרי חלול ומלא אוויר. איך הוא נקרא?",
+   "img": "img/flora-dispersal.svg",
+   "options": [
+    "מפוח",
+    "נזר",
+    "כנפית",
+    "הלקט"
+   ],
+   "answer": 0,
+   "explain": "כמו בקרקש ובתפוח סדום.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-133",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך מופץ פרי כמו זה שמסומן 4, שמכוסה ווים?",
+   "img": "img/flora-dispersal.svg",
+   "options": [
+    "נצמד לפרווה, לבגד או לנעל",
+    "עף ברוח",
+    "צף במים",
+    "מתפוצץ בלחץ"
+   ],
+   "answer": 0,
+   "explain": "אפיזואוכוריה. כמו לכיד הנחלים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-134",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "לאיזה עץ יש זרע עם כנף שמסתובב כמו מסוק?",
+   "options": [
+    "מכנף נאה",
+    "חרוב",
+    "שיטה",
+    "זית"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-135",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה צמח ממלא את הגולן בקיץ, ופירותיו נישאים בנזר דק?",
+   "options": [
+    "תגית",
+    "קרקש צהוב",
+    "לוטוס מכסיף",
+    "יפרוק"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-136",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה צמח מתנתק בקיץ ומתגלגל ברוח בצידי הדרכים?",
+   "options": [
+    "עכובית הגלגל",
+    "חצב",
+    "סירה קוצנית",
+    "עצבונית החורש"
+   ],
+   "answer": 0,
+   "explain": "גם המלחית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-137",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "למה הקרקש נקרא כך?",
+   "options": [
+    "הפרי היבש מרשרש כמו רעשן",
+    "העלים נשברים בקול",
+    "הפרי מתפוצץ בקול",
+    "הוא גדל ליד קרקס"
+   ],
+   "answer": 0,
+   "explain": "קרקש צהוב גדל בהר הנגב, וקרקש קיליקי בחרמון.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-138",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מה יש בתוך הפרי של תפוח סדום (פתילת המדבר)?",
+   "options": [
+    "אוויר, וזרעים עם ציצת שערות",
+    "ציפה מתוקה",
+    "גלעין אחד גדול",
+    "מים מלוחים"
+   ],
+   "answer": 0,
+   "explain": "הצמח מפריש מוהל לבן רעיל, ולכן לא נוגעים בו.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-139",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך מופצים זרעי חבצלת החוף?",
+   "options": [
+    "צפים במים בזכות פרי ספוגי וקל",
+    "נאכלים בידי נמלים",
+    "נורים בלחץ",
+    "נצמדים לפרווה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-140",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מתי פורחת חבצלת החוף?",
+   "options": [
+    "בסוף הקיץ, באלול",
+    "בשיא החורף",
+    "בתחילת האביב",
+    "בחנוכה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-141",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך מופצים פירות הסירה הקוצנית?",
+   "options": [
+    "נסחפים בנגר של הגשם הראשון",
+    "נישאים בכנף",
+    "נורים מהתרמיל",
+    "נאכלים בידי עטלפים"
+   ],
+   "answer": 0,
+   "explain": "הפרי ספוגי וקל, והוא נערם ליד סלעים בערוצים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-142",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מה מציף את אגוז הקוקוס בים?",
+   "options": [
+    "המעטפת הסיבית העבה",
+    "החלב שבתוכו",
+    "שכבת שומן",
+    "כנפיים דקות"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-143",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך מפיץ ירוקת החמור את זרעיו?",
+   "options": [
+    "לחץ נוזלים מתיז אותם מהפרי",
+    "הרוח נושאת אותם",
+    "נמלים אוספות אותם",
+    "הם צפים בנחלים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-144",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך נפתח תרמיל הלוטוס המכסיף?",
+   "options": [
+    "הוא מתייבש ונבקע בבת אחת",
+    "לחץ נוזלים מפוצץ אותו",
+    "ציפור מנקרת אותו",
+    "הוא נרקב בגשם"
+   ],
+   "answer": 0,
+   "explain": "לעיתים רואים מעגל צאצאים סביב צמח האם.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-145",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "היכן מתפתחים הפירות של הבוטן?",
+   "options": [
+    "בתוך הקרקע",
+    "בראש הגבעול",
+    "על הגזע",
+    "בתוך המים"
+   ],
+   "answer": 0,
+   "explain": "לכן הוא מכונה \"אגוז האדמה\".",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-146",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מהי אנדוזואוכוריה?",
+   "options": [
+    "הפצה בידי בעלי חיים שאוכלים את הפרי ומפרישים את הזרע",
+    "הפצה בהיצמדות לפרווה",
+    "הפצה באגירה ושכחה",
+    "הפצה ברוח"
+   ],
+   "answer": 0,
+   "explain": "למשל עוזרר, פטל קדוש וקיסוסית.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-147",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "נמלת הקציר אוגרת זרעים וחלקם נשכחים ונובטים. איך נקראת הפצה כזו?",
+   "options": [
+    "סינזואוכוריה",
+    "אנדוזואוכוריה",
+    "אפיזואוכוריה",
+    "הפצה בליסטית"
+   ],
+   "answer": 0,
+   "explain": "גם בלוטים מופצים כך.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-148",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה צמח נצמד בפירותיו לגוף או לסוליה?",
+   "options": [
+    "כרבולת התרנגול",
+    "עצבונית החורש",
+    "תגית",
+    "חרוב"
+   ],
+   "answer": 0,
+   "explain": "גם לכיד הנחלים וכפתור החולות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-149",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "מיהו חצי טפיל, ששואב מים מעץ אחר אבל עושה פוטוסינתזה בעצמו?",
+   "options": [
+    "דבקון הזית",
+    "קיסוסית קוצנית",
+    "פטל קדוש",
+    "עצבונית החורש"
+   ],
+   "answer": 0,
+   "explain": "גם הרנוג השיטים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-150",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איך עובר הזרע של דבקון הזית לעץ חדש?",
+   "options": [
+    "הוא דביק, והציפור מנקה ממנו את המקור על ענף אחר",
+    "הרוח נושאת אותו",
+    "הוא מתגלגל על הקרקע",
+    "נמלים נושאות אותו"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-151",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "איזה צמח בעל פרי אדום מוכר בחנויות הפרחים כ\"רוסקוס\"?",
+   "options": [
+    "עצבונית החורש",
+    "קיסוסית קוצנית",
+    "עוזרר אדום",
+    "אלת המסטיק"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-152",
+   "type": "mc",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "למה קל יותר לצמח מאשר לציפור להפוך למין פולש, לפי השיעור?",
+   "options": [
+    "קל לו יותר לחדור לבתי גידול",
+    "הוא חי פחות זמן",
+    "הוא אינו זקוק למים",
+    "אין לו טפילים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-014",
+   "type": "tf",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "כל פרי אדום ובשרני שציפורים אוכלות מתאים גם לאדם.",
+   "answer": false,
+   "explain": "הקיסוסית, למשל, מרה מאוד.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-015",
+   "type": "tf",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "עכובית הגלגל היא צמח מוגן, ואסור לקטוף אותה בשמורות טבע.",
+   "answer": true,
+   "explain": "מחוץ לשמורות ולגנים לאומיים מותר עד 5 ק\"ג לאדם, בלי לעקור מהשורש.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-016",
+   "type": "tf",
+   "topic": "flora-fruit",
+   "places": [],
+   "q": "צמחים חד-שנתיים יכולים להפיל את הזרע לידם, כי צמח האם מת ולא יתחרה בצאצאים.",
+   "answer": true,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-153",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "כמה מיני אלון יש בישראל?",
+   "options": [
+    "חמישה",
+    "שלושה",
+    "שניים",
+    "עשרה"
+   ],
+   "answer": 0,
+   "explain": "מצוי, תבור, תולע, שסוע וחרמוני.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-154",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה אלון הוא הנפוץ בהרים, לאורך גב ההר?",
+   "options": [
+    "אלון מצוי",
+    "אלון התבור",
+    "אלון שסוע",
+    "אלון חרמוני"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-155",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה אלון כיסה בעבר את מישור החוף והעמקים בצפון?",
+   "options": [
+    "אלון התבור",
+    "אלון התולע",
+    "אלון חרמוני",
+    "אלון שסוע"
+   ],
+   "answer": 0,
+   "explain": "תפוצתו הצטמצמה מאוד.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-156",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה אלון נשיר, מותאם לקור ודומה לאלוני אירופה?",
+   "options": [
+    "אלון התולע",
+    "אלון מצוי",
+    "אלון התבור",
+    "אף אחד בארץ"
+   ],
+   "answer": 0,
+   "explain": "נפוץ ביער אודם וביער מסעדה בצפון הגולן, וגדל מאזור עלי צפונה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-157",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "היכן גדלים בארץ אלון שסוע ואלון חרמוני?",
+   "options": [
+    "בחרמון ובצפון הגולן",
+    "בכרמל",
+    "בשפלת יהודה",
+    "בהר הנגב"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-158",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "מהו עפץ?",
+   "options": [
+    "גידול שהצמח מייצר בתגובה לתקיפה",
+    "פרי של אלון צעיר",
+    "פקעת בשורש",
+    "פטרייה על הגזע"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-159",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "מה מכינים מעפצי אלון התולע ומלחים?",
+   "options": [
+    "דיו שחורה לספרי תורה",
+    "צבע ארגמן",
+    "תרופה לשיעול",
+    "דבק לעץ"
+   ],
+   "answer": 0,
+   "explain": "המלח נקרא קנקנתום בלשון חז\"ל.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-160",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "לאיזו משפחה שייך הפרח המסומן 1?",
+   "img": "img/flora-families.svg",
+   "options": [
+    "מצליבים",
+    "שפתניים",
+    "מורכבים",
+    "נוריתיים"
+   ],
+   "answer": 0,
+   "explain": "ארבעה עלי כותרת בצורת צלב.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-161",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "לאיזו משפחה שייך הפרח המסומן 2?",
+   "img": "img/flora-families.svg",
+   "options": [
+    "שפתניים",
+    "מצליבים",
+    "מורכבים",
+    "פרפרניים"
+   ],
+   "answer": 0,
+   "explain": "פרח בעל שתי שפות, על גבעול מרובע.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-162",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "לאיזו משפחה שייך ה\"פרח\" המסומן 3?",
+   "img": "img/flora-families.svg",
+   "options": [
+    "מורכבים",
+    "שפתניים",
+    "מצליבים",
+    "נוריתיים"
+   ],
+   "answer": 0,
+   "explain": "זו תפרחת של פרחים זעירים שנראית כפרח אחד.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-163",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "גבעול מרובע ועלים ריחניים. לאיזו משפחה שייך הצמח?",
+   "options": [
+    "שפתניים",
+    "מצליבים",
+    "מורכבים",
+    "אלוניים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-164",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "כמה אבקנים יש לפרח ממשפחת המצליבים?",
+   "options": [
+    "6: ארבעה ארוכים ושניים קצרים",
+    "4 שווים",
+    "5 שווים",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-165",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה פרי אופייני לשפתניים?",
+   "options": [
+    "4 זרעים (שכלילים)",
+    "תרמיל",
+    "ענבה",
+    "בית גלעין"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-166",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "מהו האב הקדום של הכרובית, הברוקולי והקולרבי?",
+   "options": [
+    "כרוב הבר",
+    "חרדל השדה",
+    "צנון מצוי",
+    "לפתית"
+   ],
+   "answer": 0,
+   "explain": "כולם אותו מין, תוצאה של אלפי שנות ביות.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-167",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "מה עובה בביות כדי ליצור קולרבי?",
+   "options": [
+    "הגבעול",
+    "השורש",
+    "הפרחים",
+    "הזרע"
+   ],
+   "answer": 0,
+   "explain": "עלים צפופים נתנו כרוב.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-168",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה צמח שייך למצליבים?",
+   "options": [
+    "רוקט (ארוגולה)",
+    "נענע",
+    "סביון",
+    "בזיליקום"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-169",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה צמח שייך לשפתניים?",
+   "options": [
+    "רוזמרין",
+    "חרדל",
+    "חרצית",
+    "צנון"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-170",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו מרווה גדלה בספר המדבר וריחה חזק מאוד?",
+   "options": [
+    "מרווה ריחנית",
+    "מרוות ירושלים",
+    "מרווה דגולה",
+    "מרוות יהודה"
+   ],
+   "answer": 0,
+   "explain": "עד חצי עלה לכוס תה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-171",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו מרווה חסרת ריח ומתאימה לממולאים?",
+   "options": [
+    "מרוות ירושלים",
+    "מרווה ריחנית",
+    "מרווה משולשת",
+    "מרווה רפואית"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-172",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו מרווה גדלה בגב ההר, ועלה שלה בנוי משלושה חלקים?",
+   "options": [
+    "מרווה משולשת",
+    "מרוות ירושלים",
+    "מרווה ריחנית",
+    "מרווה דגולה"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-173",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו משפחת צמחים היא הגדולה בישראל?",
+   "options": [
+    "מורכבים",
+    "שפתניים",
+    "מצליבים",
+    "נוריתיים"
+   ],
+   "answer": 0,
+   "explain": "כ-300 מינים, כעשירית מצמחי הארץ.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-174",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה צמח מהמורכבים הוא סמל יום הזיכרון?",
+   "options": [
+    "דם המכבים",
+    "כלנית",
+    "ניסנית דו-קרנית",
+    "גדילן"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-175",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזה צמח בר הוא קרוב של הארטישוק?",
+   "options": [
+    "חורשף הקנרס",
+    "עכובית הגלגל",
+    "גדילן",
+    "דרדר מצוי"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-176",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "למה נוצר לפעמים מעגל חרציות סביב קן נמלים?",
+   "options": [
+    "הנמלים אוספות את הזרעים",
+    "הנמלים מאביקות את הפרחים",
+    "הקן מחמם את הקרקע",
+    "הנמלים אוכלות צמחים אחרים"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-177",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו ציפור ניזונה מזרעי הגדילן?",
+   "options": [
+    "חוחית",
+    "צופית",
+    "סבך",
+    "דוכיפת"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-178",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "מהי הפגה של התאנה?",
+   "options": [
+    "תפרחת סגורה שהפרחים בתוכה",
+    "פרי בשל",
+    "גידול שנוצר מטפיל",
+    "ניצן עלים"
+   ],
+   "answer": 0,
+   "explain": "לכן התאנה היא פרי קיבוצי.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-179",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "היכן מצליחה צרעת התאנה להטיל ביצים?",
+   "options": [
+    "בתאנת העיזים, שעמוד העלי בה קצר",
+    "בתאנה הנקבית, שעמוד העלי בה ארוך",
+    "על עלי התאנה",
+    "בקליפת הגזע"
+   ],
+   "answer": 0,
+   "explain": "בתאנה הנקבית היא רק מאביקה.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-180",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איזו תאנה אכילה?",
+   "options": [
+    "הנקבית",
+    "תאנת העיזים",
+    "שתיהן",
+    "אף אחת"
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-181",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "למה תלו חקלאים קדומים ענף של תאנת העיזים על תאנה נקבית?",
+   "options": [
+    "כדי שהצרעות יבקעו ויאביקו את התאנים",
+    "כדי להרחיק ציפורים",
+    "כדי להצל על הפגות",
+    "כדי להרכיב את הענף"
+   ],
+   "answer": 0,
+   "explain": "כך גדל היבול.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-mc-182",
+   "type": "mc",
+   "topic": "flora-families",
+   "places": [],
+   "q": "איך נקרא המחזור המוקדם של פגות התאנה, המוזכר בישעיהו כ\"ח?",
+   "options": [
+    "ביכורה",
+    "פגה",
+    "קפריפיקוס",
+    "שכליל"
+   ],
+   "answer": 0,
+   "explain": "\"כביכורה בטרם קיץ\".",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-017",
+   "type": "tf",
+   "topic": "flora-families",
+   "places": [],
+   "q": "לפת ולפתית הן קטניות.",
+   "answer": false,
+   "explain": "הן מצליבים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-018",
+   "type": "tf",
+   "topic": "flora-families",
+   "places": [],
+   "q": "\"פרח\" של חרצית הוא תפרחת של פרחים זעירים רבים.",
+   "answer": true,
+   "explain": "סימן ההיכר של משפחת המורכבים.",
+   "source": "botany-summary"
+  },
+  {
+   "id": "botany-tf-019",
+   "type": "tf",
+   "topic": "flora-families",
+   "places": [],
+   "q": "אלון התולע הוא עץ ירוק-עד.",
+   "answer": false,
+   "explain": "הוא נשיר ומותאם לקור.",
+   "source": "botany-summary"
   }
  ]
 }
